@@ -1,0 +1,129 @@
+---
+date: "2026-12-07 10:32:50"
+tags: "Thomson Reuters S12 mutual fund holdings, CRSP, JKP Global Factor Data, OpenAI embeddings API, Cohere embed API"
+category: "Figure, Benchmark, Relative Valuation, Text, Replication"
+---
+
+# Chart: Figure 7: relative valuation, text-based embeddings
+RV of the holdings-based and text-based embeddings (Cohere by UMAP, OpenAI by truncation) at 4 and 10 dimensions, one cross section, 2022Q4
+
+
+```{raw} html
+<p class="cb-freshness">Chart updated <time class="cb-relative-time" datetime="2026-12-07T16:32:50+00:00" title="2026-12-07 16:32 UTC">2026-12-07</time> · Data updated <time class="cb-relative-time" datetime="2026-12-07T06:09:50+00:00" title="2026-12-07 06:09 UTC">2026-12-07</time></p>
+```
+
+
+## Chart
+```{raw} html
+<iframe src="../../_static/juan-de-haro--p16_gabaix_et_al_2026/figure07_relative_valuation_text.html" height="500px" width="100%"></iframe>
+
+<p style="text-align: center;">Sources: Thomson Reuters S12 mutual fund holdings, CRSP, JKP Global Factor Data, OpenAI embeddings API, Cohere embed API</p>
+```
+[Full Screen Chart](../download_chart/juan-de-haro--p16_gabaix_et_al_2026/figure07_relative_valuation_text.html)
+
+
+
+
+Reproduces Figure 7 of Gabaix, Koijen, Richmond and Yogo (Section 7.1): the
+bars of Figure 5, plus the text-based embeddings of the firm names from Cohere
+and OpenAI.
+
+Every bar comes from a single cross section, not the mean over quarters of
+Figure 5: 2022Q4 in the replication, as in the paper, and 2025Q4 in the update
+(`PERIODS` in `src/settings.py`). The text-based embeddings are current
+snapshots, so they are downloaded for those two quarters only. There is one
+quarter, so there are no whiskers.
+
+The text vectors are reduced to 4 and 10 dimensions first, as in the paper
+(Appendix D.2; `src/embeddings/make_text_embeddings_k.py`):
+
+- OpenAI (3,072 dimensions): the first K dimensions, rescaled to unit length.
+  This is the same as asking the API for K dimensions. See the notebook
+  `03_openai_embedding_dimensions`.
+- Cohere (1,024 dimensions): UMAP. See the notebook `02_umap_cohere_embeddings`.
+
+The diagnostic reductions by principal components are in the run's results,
+not in the figure. The short dark marks are the paper's values.
+
+Made by `doit figures:figure07_relative_valuation_text` and, for the update,
+`doit figures:figure07_relative_valuation_text_update` (`src/plots/plot_figure7.py` with
+`--period`). They
+read `_data/benchmarks/relative_valuation/results/text_<quarter>.parquet`
+(`text_2022Q4` or `text_2025Q4`) and write the PNG, a PDF and the plotted values
+to their folder in `_output/figures/`.
+
+
+
+
+## Provenance
+
+
+
+What this is, where it is, what made it and from what, as `index.json` records it.
+
+| | |
+|--------------------------------|--------------------------------------------------------------------------------------|
+| What                           | Chart `juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text`, of pipeline `juan-de-haro/p16_gabaix_et_al_2026`     |
+| Where                          | `./_output/figures/figure07_relative_valuation_text/figure07_relative_valuation_text.html`                                                                 |
+| Content                        | `sha256:ac9dfb2df0a579da0363e4f26fb56bd2e0205ee943015125beb692774de08e17` · 87,744 bytes                                                               |
+| Built by                       | `doit` in `juan-de-haro/p16_gabaix_et_al_2026`                                 |
+
+
+**Made from:**
+
+- `juan-de-haro/p16_gabaix_et_al_2026:figure07_relative_valuation_text`: now at `sha256:8ced9c97d2e3…`
+
+
+
+
+
+## Chart Specs
+
+| Chart Name             | Figure 7: relative valuation, text-based embeddings                                                   |
+|------------------------|------------------------------------------------------------|
+| Chart ID               | figure07_relative_valuation_text                                               |
+| Tags                   | Figure, Benchmark, Relative Valuation, Text, Replication                                      |
+| Data Frequency         | Single cross section (2022Q4)                                              |
+| Observation Period     | Quarter end                                     |
+| Units                  | Out-of-sample R-squared (RV, eq. 15)                                                  |
+| Data Series            | Placebo, Beta, Chars, RS-Binary, RS-Ranks, RS-L-0, RS-L-Min, RS-L, Word2Vec, Cohere, OpenAI                                            |
+| HTML Chart             | [HTML](../download_chart/juan-de-haro--p16_gabaix_et_al_2026/figure07_relative_valuation_text.html)    |
+
+
+## Dataframe Manifest
+
+| Dataframe Name                 | Figure 7: plotted values                                                          |
+|--------------------------------|--------------------------------------------------------------------------------------|
+| Dataframe ID                   | [figure07_relative_valuation_text](../dataframes/juan-de-haro--p16_gabaix_et_al_2026/figure07_relative_valuation_text.md)                                       |
+| Sources                        | Thomson Reuters S12 mutual fund holdings, CRSP, JKP Global Factor Data, OpenAI embeddings API, Cohere embed API                                          |
+| Providers                      | WRDS, OpenAI, Cohere                                        |
+| Provider Links                 | https://wrds-www.wharton.upenn.edu/, https://platform.openai.com/docs/guides/embeddings, https://docs.cohere.com/reference/embed                                   |
+| Tags                           | Figure, Benchmark, Relative Valuation, Text, Replication                                             |
+| Access Types                   | WRDS subscription                                      |
+| How is data pulled?            | Computed from the text-based relative valuation run (doit figures)                                                   |
+| Dataframe Path                 | `./_output/figures/figure07_relative_valuation_text/figure07_relative_valuation_text.csv`                                                        |
+
+
+**Linked Charts:**
+
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure07_relative_valuation_text.md)
+
+
+
+## Pipeline Manifest
+
+| Pipeline Name                   | P16. Asset and Investor Embeddings                       |
+|---------------------------------|--------------------------------------------------------|
+| Pipeline ID                     | [juan-de-haro/p16_gabaix_et_al_2026](../../index.md)              |
+| Maintainer                      | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li               |
+| Contributors                    | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li |
+| Repository                     | https://github.com/juan-de-haro/p16_gabaix_et_al_2026                  |
+| Pipeline Web Page               | <a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_chartbook_outputs/docs/index.html">Pipeline Web Page</a> |
+| OS Compatibility                | Windows, Linux, macOS |
+
+
+**Build Commands:**
+```
+doit
+```

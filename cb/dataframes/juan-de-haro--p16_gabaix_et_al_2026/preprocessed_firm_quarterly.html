@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dataframe: juan-de-haro/p16_gabaix_et_al_2026:preprocessed_firm_quarterly - Firm characteristics, common sample &#8212; P16. Asset and Investor Embeddings</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=1e83680c" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+
+    <script src="../../../_static/documentation_options.js?v=b9472d72"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/preprocessed_firm_quarterly';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="../../../_static/chartbook-freshness.js?v=8268199e"></script>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Dataframe: juan-de-haro/p16_gabaix_et_al_2026:preprocessed_firm_quarterly_jkp_full - Firm characteristics, all 153, common sample" href="preprocessed_firm_quarterly_jkp_full.html" />
+    <link rel="prev" title="Dataframe: juan-de-haro/p16_gabaix_et_al_2026:preprocessed_investors - Investors, common sample" href="preprocessed_investors.html" /> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+     
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="P16. Asset and Investor Embeddings - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="P16. Asset and Investor Embeddings - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../index.html">
+                    P16. Asset and Investor Embeddings
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Start here</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../overview.html">Overview</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../figures.html">Figures and Tables</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../figures/plotted_values.html">Plotted values of the figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="figure03_rs_variance_explained.html">Figure 3: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure03_rs_variance_explained_update.html">Figure 3 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure04_variance_explained_chars_text.html">Figure 4: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure04_variance_explained_chars_text_update.html">Figure 4 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="table02_openai_nearest_firms.html">Table 2: the ten closest firms by their OpenAI embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="table02_openai_nearest_firms_update.html">Table 2 (update): the ten closest firms by their OpenAI embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure05_relative_valuation.html">Figure 5: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure05_relative_valuation_update.html">Figure 5 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure06_relative_valuation_emb_plus_chars.html">Figure 6: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure06_relative_valuation_emb_plus_chars_update.html">Figure 6 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure07_relative_valuation_text.html">Figure 7: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure07_relative_valuation_text_update.html">Figure 7 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure09_return_comovement.html">Figure 9: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure09_return_comovement_update.html">Figure 9 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure10_return_comovement_emb_plus_chars.html">Figure 10: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure10_return_comovement_emb_plus_chars_update.html">Figure 10 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure11_return_comovement_high_dim.html">Figure 11: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure11_return_comovement_high_dim_update.html">Figure 11 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure12_managed_portfolio.html">Figure 12: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure12_managed_portfolio_update.html">Figure 12 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure13_managed_portfolio_high_dim.html">Figure 13: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure13_managed_portfolio_high_dim_update.html">Figure 13 (update): plotted values</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../benchmarks.html">Benchmarks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../benchmarks/results.html">Benchmark results</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="relative_valuation_results.html">Relative valuation benchmark results</a></li>
+<li class="toctree-l3"><a class="reference internal" href="return_comovement_results.html">Return comovement benchmark results</a></li>
+<li class="toctree-l3"><a class="reference internal" href="managed_portfolio_results.html">Managed portfolio benchmark results, 2022Q4</a></li>
+<li class="toctree-l3"><a class="reference internal" href="managed_portfolio_results_update.html">Managed portfolio benchmark results, 2025Q4</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../../../data.html">Data</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../data/clean_tables.html">Layer 2: clean tables</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="holdings_s12.html">S12 fund holdings, clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="investors_s12.html">S12 funds, clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="firm_quarterly_jkp.html">JKP firm characteristics</a></li>
+<li class="toctree-l3"><a class="reference internal" href="firm_quarterly_jkp_full.html">JKP firm characteristics, all 153</a></li>
+<li class="toctree-l3"><a class="reference internal" href="firm_monthly.html">CRSP firm returns and market cap, monthly</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 current active has-children"><a class="reference internal" href="../../../data/common_sample.html">Layer 3: the common sample</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_holdings.html">Holdings, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_investors.html">Investors, common sample</a></li>
+<li class="toctree-l3 current active"><a aria-current="page" class="current reference internal" href="#">Firm characteristics, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_firm_quarterly_jkp_full.html">Firm characteristics, all 153, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_firm_names.html">Firm names, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_filter_log.html">Filter log, common sample</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../data/embeddings.html">Layer 4: embeddings</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_binary_asset.html">RS-Binary asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_binary_investor.html">RS-Binary investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_binary_components.html">RS-Binary explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_ranks_asset.html">RS-Ranks asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_ranks_investor.html">RS-Ranks investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_ranks_components.html">RS-Ranks explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_0_asset.html">RS-L-0 asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_0_investor.html">RS-L-0 investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_0_components.html">RS-L-0 explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_min_asset.html">RS-L-Min asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_min_investor.html">RS-L-Min investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_min_components.html">RS-L-Min explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k4_asset.html">RS-L (K = 4) asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k4_investor.html">RS-L (K = 4) investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k6_asset.html">RS-L (K = 6) asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k6_investor.html">RS-L (K = 6) investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k10_asset.html">RS-L (K = 10) asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k10_investor.html">RS-L (K = 10) investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_placebo_asset.html">Placebo asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_openai_asset.html">OpenAI text embeddings of the firm names</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../files/juan-de-haro--p16_gabaix_et_al_2026/openai_metadata.html">OpenAI embeddings: run metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_cohere_asset.html">Cohere text embeddings of the firm names</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../files/juan-de-haro--p16_gabaix_et_al_2026/cohere_metadata.html">Cohere embeddings: run metadata</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Project Notes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../project_overview.html">Project Overview</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../project_overview/goals.html">Goals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../project_overview/data_sources.html">Data Sources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../project_overview/methodology.html">Methodology</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../data_validation.html">Data Validation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../data_validation/s12.html">Validation of the S12 sample</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="s12_quarterly_coverage.html">S12 coverage by quarter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="s12_validation_by_quarter.html">S12 validation checks by quarter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="s12_exceptions.html">S12 ownership exceptions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../files/juan-de-haro--p16_gabaix_et_al_2026/s12_quality_reports.html">S12 quality reports</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Notebooks 📖</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/01_example_notebook_interactive.html">Example Notebook Interactive</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/02_umap_cohere_embeddings.html">Reducing the Cohere embeddings with UMAP (Figure 7)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/03_openai_embedding_dimensions.html">Smaller OpenAI embeddings: truncation, the API and PCA (Figure 7)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/04_validate_crsp.html">Data validation: CRSP</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/05_validate_jkp.html">Data validation: JKP</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/06_validate_s12.html">Data validation: S12</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/07_validate_s34.html">Data validation: S34</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/08_data_comparison.html">The data-comparison extension: S12 and S34</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Pipeline Charts 📈</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../charts.html">Chart List</a></li>
+</ul>
+
+    </div>
+</nav></div>
+        <div class="sidebar-primary-item">
+<div class="ablog-sidebar-item ablog__categories">
+  <h3>
+    <a href="../../charts/index/category.html">Categories</a>
+  </h3>
+  <ul>
+     
+    <li>
+      <a href="../../charts/index/category/benchmark.html">Benchmark (16)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/embeddings.html">Embeddings (2)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/figure.html">Figure (20)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/managed-portfolio.html">Managed Portfolio (4)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/recommender-system.html">Recommender System (2)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/relative-valuation.html">Relative Valuation (6)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/replication.html">Replication (10)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/return-comovement.html">Return Comovement (6)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/text.html">Text (2)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/update.html">Update (10)</a>
+    </li>
+     
+  </ul>
+</div>
+</div>
+        <div class="sidebar-primary-item">
+<div class="ablog-sidebar-item ablog__tagcloud">
+  <link
+    rel="stylesheet"
+    href="../../../_static/ablog/tagcloud.css"
+    type="text/css"
+  />
+  <h3><a href="../../charts/index/tag.html">Tags</a></h3>
+  <ul class="ablog-cloud">
+     
+    <li class="ablog-cloud ablog-cloud-4">
+      <a href="../../charts/index/tag/crsp.html">CRSP</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/cohere-embed-api.html">Cohere embed API</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-4">
+      <a href="../../charts/index/tag/jkp-global-factor-data.html">JKP Global Factor Data</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/openai-embeddings-api.html">OpenAI embeddings API</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-5">
+      <a href="../../charts/index/tag/thomson-reuters-s12-mutual-fund-holdings.html">Thomson Reuters S12 mutual fund holdings</a>
+    </li>
+     
+  </ul>
+</div>
+</div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../../_sources/cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/preprocessed_firm_quarterly.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Dataframe: juan-de-haro/p16_gabaix_et_al_2026:preprocessed_firm_quarterly - Firm characteristics, common sample</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#parts">Parts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                   <section class="tex2jax_ignore mathjax_ignore" id="dataframe-juan-de-haro-p16-gabaix-et-al-2026-preprocessed-firm-quarterly-firm-characteristics-common-sample">
+<h1>Dataframe: <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:preprocessed_firm_quarterly</span></code> - Firm characteristics, common sample<a class="headerlink" href="#dataframe-juan-de-haro-p16-gabaix-et-al-2026-preprocessed-firm-quarterly-firm-characteristics-common-sample" title="Link to this heading">#</a></h1>
+<p class="cb-freshness">Data updated <time class="cb-relative-time" datetime="2026-12-07T05:24:52+00:00" title="2026-12-07 05:24 UTC">2026-12-07</time></p><p>Layer 3 of the pipeline (<code class="docutils literal notranslate"><span class="pre">design/03_preprocessing.md</span></code>): the common sample that
+<strong>every</strong> model and benchmark of the paper reads. Built by <code class="docutils literal notranslate"><span class="pre">doit</span> <span class="pre">preprocess</span></code>
+(<code class="docutils literal notranslate"><span class="pre">src/holdings_pipeline/preprocess.py</span></code>) one quarter at a time, as
+<code class="docutils literal notranslate"><span class="pre">_data/preprocessed/&lt;table&gt;/YYYYQn.parquet</span></code>. Every file has a <code class="docutils literal notranslate"><span class="pre">quarter</span></code> column
+(quarter-end date), so the quarters read as one table.</p>
+<p>Within a quarter, all six tables have exactly the same firms (<code class="docutils literal notranslate"><span class="pre">permco</span></code>) and
+investors (<code class="docutils literal notranslate"><span class="pre">investor_id</span></code>). The filters follow Appendix D.1.2 and D.1.3 of
+Gabaix, Koijen, Richmond and Yogo, in this order (the <code class="docutils literal notranslate"><span class="pre">step</span></code> of <code class="docutils literal notranslate"><span class="pre">filter_log</span></code>):</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Filter</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">1a_firms_all</span></code></p></td>
+<td><p>All JKP firms of the quarter</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">1b_firms_drop_micro_nano</span></code></p></td>
+<td><p>Keep firms with a stock that is small cap or larger</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">1c_firms_drop_nonpositive_or_missing_be</span></code></p></td>
+<td><p>Keep firms with positive book equity</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">1d_firms_drop_missing_chars</span></code></p></td>
+<td><p>Keep firms with none of the eight characteristics missing</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2a_holdings_clean</span></code></p></td>
+<td><p>The clean holdings</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2b_holdings_in_firm_universe</span></code></p></td>
+<td><p>Keep holdings in the firms of step 1</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2c_holdings_drop_concentrated</span></code></p></td>
+<td><p>Drop investors whose largest position is more than 75% of their portfolio</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2d_holdings_min_degree</span></code></p></td>
+<td><p>Keep investors with at least 20 firms and firms with at least 20 investors, until nothing changes</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Then <code class="docutils literal notranslate"><span class="pre">portfolio_weight</span></code> is recomputed on the remaining portfolio, so it sums to
+one for each investor.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Table</p></th>
+<th class="head"><p>One row per</p></th>
+<th class="head"><p>Columns</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">holdings</span></code></p></td>
+<td><p>investor × firm</p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">holdings_s12</span></code>, with <code class="docutils literal notranslate"><span class="pre">portfolio_weight</span></code> recomputed</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">investors</span></code></p></td>
+<td><p>investor</p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">investors_s12</span></code>, with <code class="docutils literal notranslate"><span class="pre">n_holdings</span></code> and <code class="docutils literal notranslate"><span class="pre">aum</span></code> recomputed</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">firm_quarterly</span></code></p></td>
+<td><p>firm</p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">firm_quarterly_jkp</span></code>, not winsorized</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">firm_quarterly_jkp_full</span></code></p></td>
+<td><p>firm</p></td>
+<td><p>As <code class="docutils literal notranslate"><span class="pre">firm_quarterly_jkp_full</span></code>, not winsorized</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">firm_names</span></code></p></td>
+<td><p>firm</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">permco</span></code>, <code class="docutils literal notranslate"><span class="pre">name</span></code> (CRSP company name), <code class="docutils literal notranslate"><span class="pre">me</span></code> (CRSP market cap, USD), <code class="docutils literal notranslate"><span class="pre">quarter</span></code>, <code class="docutils literal notranslate"><span class="pre">permnos</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">filter_log</span></code></p></td>
+<td><p>filter step</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">quarter</span></code>, <code class="docutils literal notranslate"><span class="pre">step</span></code>, <code class="docutils literal notranslate"><span class="pre">n_obs</span></code>, <code class="docutils literal notranslate"><span class="pre">n_investors</span></code>, <code class="docutils literal notranslate"><span class="pre">n_firms</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Derived from S12, CRSP and JKP data licensed through WRDS: research by
+subscribers only, do not redistribute.</p>
+<section id="dataframe-glimpse">
+<h2>DataFrame Glimpse<a class="headerlink" href="#dataframe-glimpse" title="Link to this heading">#</a></h2>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Rows: 167417
+Columns: 13
+$ quarter   &lt;datetime[ns]&gt; 2002-03-31 00:00:00, 2002-03-31 00:00:00, 2002-03-31 00:00:00, 2002-03-31 00:00:00, 2002-03-31 00:00:00
+$ permco             &lt;i64&gt; 7, 25, 29, 33, 61
+$ me                 &lt;f64&gt; 8381.19195, 8069.58334, 45898.7814, 2352.0042, 20715.66262
+$ log_me             &lt;f64&gt; 9.03374542083151, 8.99585712919998, 10.7341938466766, 7.76302309473121, 9.93864534144862
+$ be                 &lt;f64&gt; 4186.0, 2970.662, 5668.4, 1046.951, 61217.0
+$ log_be             &lt;f64&gt; 8.339500903005945, 7.996540102582102, 8.64266216995072, 6.95363740939332, 11.022180207705091
+$ log_be_me          &lt;f64&gt; -0.6942445178255614, -0.999317026617877, -2.09153167672588, -0.8093856853378885, 1.0835348662564677
+$ at_gr1             &lt;f64&gt; -0.1149492870792298, -0.02870607633051125, 0.0631561189199965, 0.03163756120014027, -0.07264773307438954
+$ gp_at              &lt;f64&gt; 0.2220561368543431, 0.04943385965249268, 0.41378937270543764, 0.605868143978317, 0.15752427112284986
+$ ret_12_1           &lt;f64&gt; -0.0167641850880239, 0.3038560678577438, 0.1252555627685206, -0.06080520653624277, -0.58130677905735
+$ div_at             &lt;f64&gt; 0.0, 0.00789041436175046, 0.04358676601054507, 0.01726310146093017, 0.0
+$ beta_60m           &lt;f64&gt; 1.581503759642298, 0.4367854809200923, -0.014642443306267851, 0.03714827339808044, 1.4246769054921709
+$ size_grp           &lt;str&gt; 'mega', 'mega', 'mega', 'large', 'mega'
+</pre></div>
+</div>
+</section>
+<section id="parts">
+<h2>Parts<a class="headerlink" href="#parts" title="Link to this heading">#</a></h2>
+<p><strong>96 files</strong>, 15.7 MB in all, 167,417 rows.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>File</p></th>
+<th class="head"><p>Size</p></th>
+<th class="head"><p>Rows</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q1.parquet</span></code></p></td>
+<td><p>182.9 KB</p></td>
+<td><p>1,923</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q2.parquet</span></code></p></td>
+<td><p>178.0 KB</p></td>
+<td><p>1,865</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q3.parquet</span></code></p></td>
+<td><p>172.2 KB</p></td>
+<td><p>1,805</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q4.parquet</span></code></p></td>
+<td><p>178.9 KB</p></td>
+<td><p>1,875</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q1.parquet</span></code></p></td>
+<td><p>166.7 KB</p></td>
+<td><p>1,747</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q2.parquet</span></code></p></td>
+<td><p>179.3 KB</p></td>
+<td><p>1,884</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q3.parquet</span></code></p></td>
+<td><p>179.4 KB</p></td>
+<td><p>1,889</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q4.parquet</span></code></p></td>
+<td><p>177.4 KB</p></td>
+<td><p>1,867</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q1.parquet</span></code></p></td>
+<td><p>175.0 KB</p></td>
+<td><p>1,839</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q2.parquet</span></code></p></td>
+<td><p>172.4 KB</p></td>
+<td><p>1,805</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q3.parquet</span></code></p></td>
+<td><p>169.0 KB</p></td>
+<td><p>1,764</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q4.parquet</span></code></p></td>
+<td><p>168.9 KB</p></td>
+<td><p>1,764</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q1.parquet</span></code></p></td>
+<td><p>165.0 KB</p></td>
+<td><p>1,718</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q2.parquet</span></code></p></td>
+<td><p>164.5 KB</p></td>
+<td><p>1,711</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q3.parquet</span></code></p></td>
+<td><p>168.2 KB</p></td>
+<td><p>1,751</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q4.parquet</span></code></p></td>
+<td><p>169.0 KB</p></td>
+<td><p>1,758</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q1.parquet</span></code></p></td>
+<td><p>165.5 KB</p></td>
+<td><p>1,720</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q2.parquet</span></code></p></td>
+<td><p>163.7 KB</p></td>
+<td><p>1,697</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q3.parquet</span></code></p></td>
+<td><p>163.4 KB</p></td>
+<td><p>1,695</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q4.parquet</span></code></p></td>
+<td><p>161.1 KB</p></td>
+<td><p>1,672</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q1.parquet</span></code></p></td>
+<td><p>159.1 KB</p></td>
+<td><p>1,649</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q2.parquet</span></code></p></td>
+<td><p>158.4 KB</p></td>
+<td><p>1,642</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q3.parquet</span></code></p></td>
+<td><p>159.6 KB</p></td>
+<td><p>1,657</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q4.parquet</span></code></p></td>
+<td><p>161.3 KB</p></td>
+<td><p>1,676</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q1.parquet</span></code></p></td>
+<td><p>161.1 KB</p></td>
+<td><p>1,673</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q2.parquet</span></code></p></td>
+<td><p>162.7 KB</p></td>
+<td><p>1,694</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q3.parquet</span></code></p></td>
+<td><p>163.4 KB</p></td>
+<td><p>1,698</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q4.parquet</span></code></p></td>
+<td><p>170.8 KB</p></td>
+<td><p>1,778</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q1.parquet</span></code></p></td>
+<td><p>171.1 KB</p></td>
+<td><p>1,788</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q2.parquet</span></code></p></td>
+<td><p>163.5 KB</p></td>
+<td><p>1,704</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q3.parquet</span></code></p></td>
+<td><p>157.8 KB</p></td>
+<td><p>1,643</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q4.parquet</span></code></p></td>
+<td><p>160.6 KB</p></td>
+<td><p>1,673</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q1.parquet</span></code></p></td>
+<td><p>158.8 KB</p></td>
+<td><p>1,654</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q2.parquet</span></code></p></td>
+<td><p>162.4 KB</p></td>
+<td><p>1,695</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q3.parquet</span></code></p></td>
+<td><p>155.1 KB</p></td>
+<td><p>1,614</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q4.parquet</span></code></p></td>
+<td><p>164.8 KB</p></td>
+<td><p>1,722</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q1.parquet</span></code></p></td>
+<td><p>147.0 KB</p></td>
+<td><p>1,523</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q2.parquet</span></code></p></td>
+<td><p>145.7 KB</p></td>
+<td><p>1,507</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q3.parquet</span></code></p></td>
+<td><p>147.8 KB</p></td>
+<td><p>1,529</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q4.parquet</span></code></p></td>
+<td><p>148.1 KB</p></td>
+<td><p>1,532</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q1.parquet</span></code></p></td>
+<td><p>146.0 KB</p></td>
+<td><p>1,508</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q2.parquet</span></code></p></td>
+<td><p>147.6 KB</p></td>
+<td><p>1,524</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q3.parquet</span></code></p></td>
+<td><p>147.6 KB</p></td>
+<td><p>1,524</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q4.parquet</span></code></p></td>
+<td><p>146.3 KB</p></td>
+<td><p>1,509</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q1.parquet</span></code></p></td>
+<td><p>149.1 KB</p></td>
+<td><p>1,537</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q2.parquet</span></code></p></td>
+<td><p>150.1 KB</p></td>
+<td><p>1,546</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q3.parquet</span></code></p></td>
+<td><p>150.8 KB</p></td>
+<td><p>1,556</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q4.parquet</span></code></p></td>
+<td><p>152.3 KB</p></td>
+<td><p>1,570</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2014Q1.parquet</span></code></p></td>
+<td><p>150.4 KB</p></td>
+<td><p>1,549</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2014Q2.parquet</span></code></p></td>
+<td><p>152.1 KB</p></td>
+<td><p>1,569</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>And 46 more: <code class="docutils literal notranslate"><span class="pre">assets.files(&quot;preprocessed_firm_quarterly&quot;)</span></code> gives every file.</p>
+</section>
+<section id="provenance">
+<h2>Provenance<a class="headerlink" href="#provenance" title="Link to this heading">#</a></h2>
+<p>What this is, where it is, what made it and from what, as <code class="docutils literal notranslate"><span class="pre">index.json</span></code> records it.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>What</p></td>
+<td><p>Dataframe <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:preprocessed_firm_quarterly</span></code>, of pipeline <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Where</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">./_data/preprocessed/firm_quarterly/*.parquet</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Content</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sha256:b54f4c2875829b77e24d455c494729aec4e5988299615e446332f8d2a1f955da</span></code> · 16,492,504 bytes · 167,417 rows · 13 columns</p></td>
+</tr>
+<tr class="row-odd"><td><p>Built by</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">doit</span></code> in <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Series</p></td>
+<td><p>12 columns documented</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="dataframe-manifest">
+<h2>Dataframe Manifest<a class="headerlink" href="#dataframe-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dataframe Name</p></th>
+<th class="head"><p>Firm characteristics, common sample</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Dataframe ID</p></td>
+<td><p><a class="reference internal" href="#"><span class="std std-doc">preprocessed_firm_quarterly</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sources</p></td>
+<td><p>Thomson Reuters S12 mutual fund holdings, CRSP, JKP Global Factor Data</p></td>
+</tr>
+<tr class="row-even"><td><p>Providers</p></td>
+<td><p>WRDS</p></td>
+</tr>
+<tr class="row-odd"><td><p>Provider Links</p></td>
+<td><p><a class="reference external" href="https://wrds-www.wharton.upenn.edu/">https://wrds-www.wharton.upenn.edu/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Tags</p></td>
+<td><p>Firm Characteristics, Layer 3</p></td>
+</tr>
+<tr class="row-odd"><td><p>Access Types</p></td>
+<td><p>WRDS subscription</p></td>
+</tr>
+<tr class="row-even"><td><p>How is data pulled?</p></td>
+<td><p>Built from the layer 2 tables (doit preprocess)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dataframe Path</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">./_data/preprocessed/firm_quarterly/*.parquet</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Linked Charts:</strong></p>
+<ul class="simple">
+<li><p>None</p></li>
+</ul>
+</section>
+<section id="pipeline-manifest">
+<h2>Pipeline Manifest<a class="headerlink" href="#pipeline-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Pipeline Name</p></th>
+<th class="head"><p>P16. Asset and Investor Embeddings</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Pipeline ID</p></td>
+<td><p><a class="reference internal" href="../../../index.html"><span class="std std-doc">juan-de-haro/p16_gabaix_et_al_2026</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Maintainer</p></td>
+<td><p>Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li</p></td>
+</tr>
+<tr class="row-even"><td><p>Contributors</p></td>
+<td><p>Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li</p></td>
+</tr>
+<tr class="row-odd"><td><p>Repository</p></td>
+<td><p><a class="github reference external" href="https://github.com/juan-de-haro/p16_gabaix_et_al_2026">juan-de-haro/p16_gabaix_et_al_2026</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Pipeline Web Page</p></td>
+<td><p><a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_chartbook_outputs/docs/index.html">Pipeline Web Page</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>OS Compatibility</p></td>
+<td><p>Windows, Linux, macOS</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Build Commands:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">doit</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+<div class="section ablog__blog_comments">
+   
+</div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="preprocessed_investors.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:preprocessed_investors</span></code> - Investors, common sample</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="preprocessed_firm_quarterly_jkp_full.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:preprocessed_firm_quarterly_jkp_full</span></code> - Firm characteristics, all 153, common sample</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#parts">Parts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
