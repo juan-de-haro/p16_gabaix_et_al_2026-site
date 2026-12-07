@@ -1,0 +1,19 @@
+# P16. Asset and Investor Embeddings
+
+> A ChartBook pipeline, `juan-de-haro/p16_gabaix_et_al_2026`.
+
+What it says of itself: “A data science project”
+
+Each line links a page of this site, relative to this file, then gives the record's ID and, in quotation marks, what its owner wrote of it. Every record, with its fields, inputs and content hashes, is in [index.json](index.json).
+
+An ID is `pipeline:name` for a dataframe, `pipeline:chart/name` for a chart, `pipeline:model/name` for a model and `pipeline:file/name` for files. Inside that pipeline, an asset is named without the pipeline (`chartbook path name`, `chartbook path model/name`, `data.load("name")`, `assets.files("file/name")`); in another pipeline that declares it in `[dependencies]` and has pinned it, by the dependency's key, a colon and the name. Through a catalog that lists it: `data.load(pipeline="pipeline", dataframe="name", catalog_path="...")`.
+
+## Pipelines
+
+- [P16. Asset and Investor Embeddings](index.html): `juan-de-haro/p16_gabaix_et_al_2026`. “A data science project”
+
+## Dataframes
+
+- [Managed portfolio benchmark results, 2022Q4](cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/managed_portfolio_results.html): `juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results`. “MP score (eq. 19) of each model and dimension: Figures 12 and 13.”
+- [Relative valuation benchmark results](cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/relative_valuation_results.html): `juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results`. “RV score (eq. 15) of each model and dimension, averaged over the quarters: Figures 5 and 6.”
+- [Return comovement benchmark results](cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/return_comovement_results.html): `juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results`. “RC score (eq. 17) of each model and dimension, pooled over the return quarters: Figures 9, 10 and 11.”

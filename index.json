@@ -1,0 +1,1386 @@
+{
+  "schema": "chartbook/index/v1",
+  "generated_at": "2026-12-07T06:10:28Z",
+  "generator": {
+    "name": "chartbook",
+    "version": "0.6.0"
+  },
+  "root": "juan-de-haro/p16_gabaix_et_al_2026",
+  "records": [
+    {
+      "kind": "Pipeline",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "P16. Asset and Investor Embeddings",
+      "description": "A data science project",
+      "maintainer": "Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li",
+      "contributors": [
+        "Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li"
+      ],
+      "repo_url": "https://github.com/juan-de-haro/p16_gabaix_et_al_2026",
+      "copyright": "2026",
+      "os_compatibility": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "location": {
+        "kind": "path"
+      },
+      "scripts": {
+        "build": "doit"
+      },
+      "assets": [
+        "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+        "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+        "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/01_example_notebook_interactive",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/02_umap_cohere_embeddings",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/03_openai_embedding_dimensions",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/04_validate_crsp",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/05_validate_jkp",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/06_validate_s12",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/07_validate_s34"
+      ],
+      "docs": {
+        "path": "./README.md",
+        "content_hash": "sha256:5ed8976fe9d5b2c1ca71f2dc0da5b3aabfe3c3d0402155eabbbd8a5ba8853cd9"
+      },
+      "site_dir": {
+        "path": "docs_src/site"
+      },
+      "site_pages": [
+        "data_validation.md",
+        "index_toc.md",
+        "project_overview.md",
+        "project_overview/data_sources.md",
+        "project_overview/goals.md",
+        "project_overview/methodology.md"
+      ],
+      "code_changed_at": "2026-12-07T05:00:38Z"
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Managed portfolio benchmark results, 2022Q4",
+      "description": "MP score (eq. 19) of each model and dimension: Figures 12 and 13.",
+      "location": {
+        "kind": "file",
+        "path": "_data/benchmarks/managed_portfolio/results/2022Q4.parquet",
+        "modified_at": "2026-12-07T06:06:47Z"
+      },
+      "content_hash": "sha256:7b0e52592dc611a94532b6756503cac1567d54bdba63208ab3a6691f8bfc74fc",
+      "size_bytes": 14872,
+      "glimpse": "Rows: 21\nColumns: 22\n$ quarter            <datetime[ns]> 2022-12-31 00:00:00, 2022-12-31 00:00:00, 2022-12-31 00:00:00, 2022-12-31 00:00:00, 2022-12-31 00:00:00\n$ model                       <str> 'placebo', 'placebo', 'beta', 'chars', 'rs_binary'\n$ label                       <str> 'Placebo', 'Placebo', 'Beta', 'Chars', 'RS-Binary'\n$ n_dimensions                <i64> 6, 10, 1, 6, 6\n$ size                        <str> 'base', 'large', 'base', 'base', 'base'\n$ alpha                       <f64> 100000.0, 100000.0, 31.6227766016838, 3.16227766016838, 3.16227766016838\n$ alpha_on_grid_edge         <bool> True, True, False, False, False\n$ mp                          <f64> -4.06874502600907e-06, -4.73739509154747e-06, 0.00466975083690524, 0.17854796260708838, 0.163937945701715\n$ mp_se                       <f64> 1.06100359106488e-06, 1.357817755368207e-06, 0.0003788039720092683, 0.006828016142059584, 0.00604122032732466\n$ n_cases                     <i64> 1067, 1067, 1067, 1067, 1067\n$ sum_log_p                   <f64> -8078.33575860866, -8078.3411601664175, -8040.579228372354, -6635.93836771187, -6753.962509502284\n$ sum_log_uniform             <f64> -8078.3028900539575, -8078.3028900539575, -8078.3028900539575, -8078.3028900539575, -8078.3028900539575\n$ mean_log_p                  <f64> -7.571073813129017, -7.57107887550742, -7.535688124060313, -6.21924870450972, -6.329861770855\n$ mean_log_uniform            <f64> -7.571043008485433, -7.571043008485433, -7.571043008485433, -7.571043008485433, -7.571043008485433\n$ mp_eq19_printed             <f64> 0.797704951079019, 0.797706153109662, 0.7893028366621924, 0.47672238628832075, 0.5029867791513407\n$ tau_oracle                  <f64> 148.4125053946299, 148.41250503558524, 0.354029401969557, 0.397087731856622, 0.29114248889807737\n$ mp_tau_oracle               <f64> -2.7380298028845118e-08, -3.1862409377581e-08, 0.00788423155993334, 0.256028648904318, 0.284839181012347\n$ mp_ols                      <f64> -0.00555448117036561, -0.013094162162331058, 0.00786501345888357, 0.18058020081497816, 0.1533285262405507\n$ mp_delta_colmean            <f64> null, null, null, null, 0.19394341969529616\n$ status                      <str> 'estimated', 'estimated', 'estimated', 'estimated', 'estimated'\n$ embedding_sample            <str> 'none', 'none', 'none', 'none', 'train'\n$ cases_sha256                <str> 'fcffd2cedfa211bf919612f49bd48a830083480531d70974ecaaddb481ef1ef8', 'fcffd2cedfa211bf919612f49bd48a830083480531d70974ecaaddb481ef1ef8', 'fcffd2cedfa211bf919612f49bd48a830083480531d70974ecaaddb481ef1ef8', 'fcffd2cedfa211bf919612f49bd48a830083480531d70974ecaaddb481ef1ef8', 'fcffd2cedfa211bf919612f49bd48a830083480531d70974ecaaddb481ef1ef8'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 21,
+      "columns": [
+        {
+          "name": "quarter",
+          "dtype": "datetime[ns]"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "label",
+          "dtype": "string"
+        },
+        {
+          "name": "n_dimensions",
+          "dtype": "int64"
+        },
+        {
+          "name": "size",
+          "dtype": "string"
+        },
+        {
+          "name": "alpha",
+          "dtype": "float64"
+        },
+        {
+          "name": "alpha_on_grid_edge",
+          "dtype": "boolean"
+        },
+        {
+          "name": "mp",
+          "dtype": "float64"
+        },
+        {
+          "name": "mp_se",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_cases",
+          "dtype": "int64"
+        },
+        {
+          "name": "sum_log_p",
+          "dtype": "float64"
+        },
+        {
+          "name": "sum_log_uniform",
+          "dtype": "float64"
+        },
+        {
+          "name": "mean_log_p",
+          "dtype": "float64"
+        },
+        {
+          "name": "mean_log_uniform",
+          "dtype": "float64"
+        },
+        {
+          "name": "mp_eq19_printed",
+          "dtype": "float64"
+        },
+        {
+          "name": "tau_oracle",
+          "dtype": "float64"
+        },
+        {
+          "name": "mp_tau_oracle",
+          "dtype": "float64"
+        },
+        {
+          "name": "mp_ols",
+          "dtype": "float64"
+        },
+        {
+          "name": "mp_delta_colmean",
+          "dtype": "float64"
+        },
+        {
+          "name": "status",
+          "dtype": "string"
+        },
+        {
+          "name": "embedding_sample",
+          "dtype": "string"
+        },
+        {
+          "name": "cases_sha256",
+          "dtype": "string"
+        }
+      ],
+      "provider_links": [
+        "https://wrds-www.wharton.upenn.edu/",
+        "https://wrds-www.wharton.upenn.edu/",
+        "https://jkpfactors.com/"
+      ],
+      "providers": [
+        "WRDS",
+        "WRDS",
+        "jkpfactors.com"
+      ],
+      "pull_method": "Built from the preprocessed tables by src/benchmarks/managed_portfolio.py",
+      "sources": [
+        "WRDS Thomson Reuters S12 mutual fund holdings",
+        "CRSP",
+        "JKP characteristics"
+      ],
+      "tags": [
+        "Benchmark",
+        "Managed Portfolio",
+        "Embeddings",
+        "Figure 12",
+        "Figure 13"
+      ],
+      "docs": {
+        "text": "One row per model and dimension of the managed portfolio benchmark (Gabaix,\nKoijen, Richmond and Yogo, Section 4.3): each model predicts the second largest\nposition of 1,067 held-out S12 funds from their other positions.\n\n- `mp`: the score, 1 - sum ln p / sum ln(1 / C), 0 for a uniform guess and 1\n  for a perfect one; `mp_se` its bootstrap standard error across test funds.\n- `size`: `base` (6 dimensions), `large` (10) or `high_dim` (Figure 13);\n  `status`: `estimated` or `diagnostic`. A model that could not be estimated\n  (RS-L and Word2Vec, until their estimators are on this branch) has no\n  rows.\n- `alpha`: ridge penalty of the investor fold-in, chosen by cross-validation.\n- `mp_ols`, `mp_delta_colmean`, `mp_tau_oracle`, `mp_eq19_printed`: diagnostics,\n  not the paper's specification. `mp_eq19_printed` is eq. (19) as printed in\n  the 2026 paper, with |A_i(k)| read as the number of context holdings: a\n  convention pending clarification with the authors, so it is not the paper's\n  score. `mp` uses the candidate-normalized form of the 2024 draft.\n\nEvery model is scored on the same cases and bootstrap draws. The paired standard\nerror of a difference between two models (much smaller than `mp_se`) is in\n`_data/benchmarks/managed_portfolio/differences/2022Q4.parquet`.\n\nWritten by `src/benchmarks/managed_portfolio.py`; method in\n`design/04_models_and_benchmarks.md`, \"Managed portfolio benchmark\".\n",
+        "content_hash": "sha256:37ccfb0cdd596364415d675e93c770c1d9eb934c7b43990b9b54b9ae9e05304c"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#quarter",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "quarter"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "quarter",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#model",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "model"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "model",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#label",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "label"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "label",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#n_dimensions",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "n_dimensions"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "n_dimensions",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#size",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "size"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "size",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#alpha",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "alpha"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "alpha",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#alpha_on_grid_edge",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "alpha_on_grid_edge"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "alpha_on_grid_edge",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mp",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mp"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mp",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mp_se",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mp_se"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mp_se",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#n_cases",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "n_cases"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "n_cases",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#sum_log_p",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "sum_log_p"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "sum_log_p",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#sum_log_uniform",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "sum_log_uniform"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "sum_log_uniform",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mean_log_p",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mean_log_p"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mean_log_p",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mean_log_uniform",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mean_log_uniform"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mean_log_uniform",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mp_eq19_printed",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mp_eq19_printed"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mp_eq19_printed",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#tau_oracle",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "tau_oracle"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "tau_oracle",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mp_tau_oracle",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mp_tau_oracle"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mp_tau_oracle",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mp_ols",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mp_ols"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mp_ols",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#mp_delta_colmean",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "mp_delta_colmean"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "mp_delta_colmean",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#status",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "status"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "status",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#embedding_sample",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "embedding_sample"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "embedding_sample",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results#cases_sha256",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "managed_portfolio_results",
+        "part": "cases_sha256"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results",
+      "column": "cases_sha256",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Relative valuation benchmark results",
+      "description": "RV score (eq. 15) of each model and dimension, averaged over the quarters: Figures 5 and 6.",
+      "location": {
+        "kind": "file",
+        "path": "_data/benchmarks/relative_valuation/summary/results.parquet",
+        "modified_at": "2026-12-07T05:47:58Z"
+      },
+      "content_hash": "sha256:42d01372aad0fd167cebe7c2315f51042b9cdba280455b4fb8c30bae535f340f",
+      "size_bytes": 11063,
+      "glimpse": "Rows: 66\nColumns: 14\n$ model          <str> 'placebo', 'placebo', 'placebo', 'beta', 'chars'\n$ label          <str> 'Placebo', 'Placebo', 'Placebo', 'Beta', 'Chars'\n$ spec           <str> 'embeddings', 'embeddings', 'embeddings', 'embeddings', 'embeddings'\n$ n_dimensions   <i64> 4, 10, 128, 1, 4\n$ rv             <f64> -0.0013165501737659273, -0.000569575881804777, -0.0012461609652811413, 0.014408012578365634, 0.1629856792102814\n$ rv_quarter_sd  <f64> 0.0037055344438793, 0.003077148258211051, 0.0036896760839727114, 0.02399300018479464, 0.06060046930802086\n$ n_quarters     <i64> 72, 72, 72, 72, 72\n$ r2_sse         <f64> -0.00509656184394373, -0.004343587401181305, -0.00499404959821599, 0.0106643633962368, 0.15965813461057687\n$ alpha_median   <f64> 10000.0, 10000.0, 10000.0, 100.0, 46.41588833612773\n$ n_test_firms   <f64> 340.6666666666667, 340.6666666666667, 340.6666666666667, 340.6666666666667, 340.6666666666667\n$ rv_se_quarters <f64> 0.000436701422197896, 0.00036264540001623464, 0.00043483249655982165, 0.002827602188613063, 0.0071418337984648\n$ first_quarter  <str> '2005Q1', '2005Q1', '2005Q1', '2005Q1', '2005Q1'\n$ last_quarter   <str> '2022Q4', '2022Q4', '2022Q4', '2022Q4', '2022Q4'\n$ window         <str> 'replication', 'replication', 'replication', 'replication', 'replication'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 66,
+      "columns": [
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "label",
+          "dtype": "string"
+        },
+        {
+          "name": "spec",
+          "dtype": "string"
+        },
+        {
+          "name": "n_dimensions",
+          "dtype": "int64"
+        },
+        {
+          "name": "rv",
+          "dtype": "float64"
+        },
+        {
+          "name": "rv_quarter_sd",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_quarters",
+          "dtype": "int64"
+        },
+        {
+          "name": "r2_sse",
+          "dtype": "float64"
+        },
+        {
+          "name": "alpha_median",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_test_firms",
+          "dtype": "float64"
+        },
+        {
+          "name": "rv_se_quarters",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_quarter",
+          "dtype": "string"
+        },
+        {
+          "name": "last_quarter",
+          "dtype": "string"
+        },
+        {
+          "name": "window",
+          "dtype": "string"
+        }
+      ],
+      "provider_links": [
+        "https://wrds-www.wharton.upenn.edu/",
+        "https://wrds-www.wharton.upenn.edu/",
+        "https://jkpfactors.com/"
+      ],
+      "providers": [
+        "WRDS",
+        "WRDS",
+        "jkpfactors.com"
+      ],
+      "pull_method": "Built from the preprocessed tables and the saved embeddings by src/benchmarks/relative_valuation/run_relative_valuation.py",
+      "sources": [
+        "WRDS Thomson Reuters S12 mutual fund holdings",
+        "CRSP",
+        "JKP characteristics"
+      ],
+      "tags": [
+        "Benchmark",
+        "Relative Valuation",
+        "Embeddings",
+        "Figure 5",
+        "Figure 6"
+      ],
+      "docs": {
+        "text": "One row per model, dimension and window of the relative valuation benchmark\n(Gabaix, Koijen, Richmond and Yogo, Section 4.1): the asset embeddings of\nquarter t explain the valuation residual of quarter t (log market equity net\nof log book equity, eq. 13), with a ridge regression fitted on 80% of the\nfirms and scored on the other 20%.\n\n- `rv`: the out-of-sample R2 of eq. (15), the mean over the quarters of the\n  window; `rv_se_quarters` the SD of the quarterly RV over the square root of\n  `n_quarters`.\n- `window`: `replication` (quarters 2005Q1-2022Q4, Figures 5 and 6) or\n  `update` (quarters 2023Q1-2025Q4, their update); `first_quarter`,\n  `last_quarter`.\n- `spec`: `embeddings`, or `plus_chars` (the embeddings plus the four\n  characteristics, Figure 6); `n_dimensions`: 4 (base), 10 (large) or 128.\n- `r2_sse`: a diagnostic with sums of squares instead of variances.\n\nEvery model is scored on the same firms and split in each quarter. The scores\nof each quarter are in `_data/benchmarks/relative_valuation/results/`.\n\nThe text-based embeddings of Figure 7 (Cohere and OpenAI, reduced to 4 and 10\ndimensions) are scored in 2022Q4 only, with the RS variants on the same split,\nin `_data/benchmarks/relative_valuation/results/text_2022Q4.parquet`\n(`--text`); they are not in this summary.\n\nWritten by `src/benchmarks/relative_valuation/run_relative_valuation.py\n--summary`; see `design/relative_valuation_2022_handoff.md`.\n",
+        "content_hash": "sha256:bc97fd9dd41d308d2e774e5adaf27bcbe7b09f14174081e7557514ffd1c63d16"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#model",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "model"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "model",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#label",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "label"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "label",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#spec",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "spec"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "spec",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#n_dimensions",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "n_dimensions"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "n_dimensions",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#rv",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "rv"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "rv",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#rv_quarter_sd",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "rv_quarter_sd"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "rv_quarter_sd",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#n_quarters",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "n_quarters"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "n_quarters",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#r2_sse",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "r2_sse"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "r2_sse",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#alpha_median",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "alpha_median"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "alpha_median",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#n_test_firms",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "n_test_firms"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "n_test_firms",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#rv_se_quarters",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "rv_se_quarters"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "rv_se_quarters",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#first_quarter",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "first_quarter"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "first_quarter",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#last_quarter",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "last_quarter"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "last_quarter",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results#window",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "relative_valuation_results",
+        "part": "window"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results",
+      "column": "window",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Return comovement benchmark results",
+      "description": "RC score (eq. 17) of each model and dimension, pooled over the return quarters: Figures 9, 10 and 11.",
+      "location": {
+        "kind": "file",
+        "path": "_data/benchmarks/return_comovement/summary/results.parquet",
+        "modified_at": "2026-12-07T06:03:47Z"
+      },
+      "content_hash": "sha256:a36faf2c815c91432a72e1096aee77014f468ad6ad52dbcee517e26c7234fb61",
+      "size_bytes": 12470,
+      "glimpse": "Rows: 52\nColumns: 17\n$ model         <str> 'placebo', 'placebo', 'beta', 'chars', 'rs_binary'\n$ label         <str> 'Placebo', 'Placebo', 'Beta', 'Chars', 'RS-Binary'\n$ spec          <str> 'embeddings', 'embeddings', 'embeddings', 'embeddings', 'embeddings'\n$ size          <str> 'base', 'large', 'base', 'base', 'base'\n$ n_dimensions  <i64> 6, 10, 1, 6, 6\n$ rc            <f64> -7.944224261559506e-05, -0.00011197509887525144, 0.024857683448479034, 0.056325015129032, 0.024674584864246812\n$ rc_sse        <f64> -0.003207268906476663, -0.0032451560955195683, 0.021886130604396276, 0.053426476012991844, 0.0216182288923697\n$ n_months      <i64> 213, 213, 213, 213, 213\n$ rc_month_sd   <f64> 0.001285205879038647, 0.0017376203558267436, 0.039041043937091534, 0.058708953979624244, 0.02695901384938154\n$ n_test_firms  <f64> 338.1267605633803, 338.1267605633803, 338.1267605633803, 338.1267605633803, 338.1267605633803\n$ rc_se_months  <f64> 8.80608558121249e-05, 0.00011905978497789829, 0.0026750482525575727, 0.0040226712432622665, 0.00184720119176803\n$ rc_se         <f64> 8.461826653339626e-05, 0.00010106725411217932, 0.001383188024894801, 0.00212807897588688, 0.0011574087804172768\n$ alpha_median  <f64> 1000000.0, 1000000.0, 100.0, 100.0, 31.6227766016838\n$ first_quarter <str> '2005Q2', '2005Q2', '2005Q2', '2005Q2', '2005Q2'\n$ last_quarter  <str> '2022Q4', '2022Q4', '2022Q4', '2022Q4', '2022Q4'\n$ n_quarters    <i64> 71, 71, 71, 71, 71\n$ window        <str> 'replication', 'replication', 'replication', 'replication', 'replication'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 52,
+      "columns": [
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "label",
+          "dtype": "string"
+        },
+        {
+          "name": "spec",
+          "dtype": "string"
+        },
+        {
+          "name": "size",
+          "dtype": "string"
+        },
+        {
+          "name": "n_dimensions",
+          "dtype": "int64"
+        },
+        {
+          "name": "rc",
+          "dtype": "float64"
+        },
+        {
+          "name": "rc_sse",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "rc_month_sd",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_test_firms",
+          "dtype": "float64"
+        },
+        {
+          "name": "rc_se_months",
+          "dtype": "float64"
+        },
+        {
+          "name": "rc_se",
+          "dtype": "float64"
+        },
+        {
+          "name": "alpha_median",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_quarter",
+          "dtype": "string"
+        },
+        {
+          "name": "last_quarter",
+          "dtype": "string"
+        },
+        {
+          "name": "n_quarters",
+          "dtype": "int64"
+        },
+        {
+          "name": "window",
+          "dtype": "string"
+        }
+      ],
+      "provider_links": [
+        "https://wrds-www.wharton.upenn.edu/",
+        "https://wrds-www.wharton.upenn.edu/",
+        "https://jkpfactors.com/"
+      ],
+      "providers": [
+        "WRDS",
+        "WRDS",
+        "jkpfactors.com"
+      ],
+      "pull_method": "Built from firm_monthly, the preprocessed tables and the saved embeddings by src/benchmarks/return_comovement.py",
+      "sources": [
+        "WRDS Thomson Reuters S12 mutual fund holdings",
+        "CRSP",
+        "JKP characteristics"
+      ],
+      "tags": [
+        "Benchmark",
+        "Return Comovement",
+        "Embeddings",
+        "Figure 9",
+        "Figure 10",
+        "Figure 11"
+      ],
+      "docs": {
+        "text": "One row per model, dimension and window of the return comovement benchmark\n(Gabaix, Koijen, Richmond and Yogo, Section 4.2): the asset embeddings of\nquarter t - 1 explain the cross section of monthly returns in quarter t, with a\nridge regression fitted on 80% of the firms and scored on the other 20%.\n\n- `rc`: the out-of-sample R2 of eq. (17), averaged over every month of the\n  window; `rc_se` its bootstrap standard error across test firms,\n  `rc_se_months` the SD of the monthly R2 over the square root of `n_months`.\n- `window`: `replication` (return quarters 2005Q2-2022Q4, Figure 9) or\n  `update` (return quarters 2023Q2-2025Q4, its update); `first_quarter`,\n  `last_quarter`.\n- `spec`: `embeddings`, or `plus_chars` (a large model plus the six\n  characteristics, Figure 10); `size`: `base` (6), `large` (10), `high_dim`\n  (RS-L-Min, Figure 11) or `plus_chars`. A model without saved embeddings\n  (RS-L and Word2Vec, until they are estimated) has no rows.\n- `rc_sse`: a diagnostic with sums of squares instead of variances.\n\nEvery model is scored on the same firms and bootstrap draws. The paired\nstandard error of a difference between two models is in\n`_data/benchmarks/return_comovement/summary/differences.parquet`.\n\nWritten by `src/benchmarks/return_comovement.py --summary`; method in\n`design/04_models_and_benchmarks.md`, \"Return comovement benchmark\".\n",
+        "content_hash": "sha256:4922bbecb57ea969b02149e72622b880ddf7255d8de6e4ed5d304e7600479c7e"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#model",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "model"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "model",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#label",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "label"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "label",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#spec",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "spec"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "spec",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#size",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "size"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "size",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#n_dimensions",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "n_dimensions"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "n_dimensions",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#rc",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "rc"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "rc",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#rc_sse",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "rc_sse"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "rc_sse",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#n_months",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "n_months"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#rc_month_sd",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "rc_month_sd"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "rc_month_sd",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#n_test_firms",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "n_test_firms"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "n_test_firms",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#rc_se_months",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "rc_se_months"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "rc_se_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#rc_se",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "rc_se"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "rc_se",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#alpha_median",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "alpha_median"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "alpha_median",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#first_quarter",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "first_quarter"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "first_quarter",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#last_quarter",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "last_quarter"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "last_quarter",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#n_quarters",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "n_quarters"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "n_quarters",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results#window",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "return_comovement_results",
+        "part": "window"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results",
+      "column": "window",
+      "declared": false
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/01_example_notebook_interactive",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "01_example_notebook_interactive"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Example Notebook Interactive",
+      "description": "Example notebook for demonstrating how to construct a Chartbook notebook.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/01_example_notebook_interactive.ipynb",
+        "modified_at": "2026-12-06T21:58:07Z"
+      },
+      "content_hash": "sha256:039eabcf6266cf5e0ccbf2a921203cf0d15a79208c148155881cbd4b5216baf3",
+      "size_bytes": 4704322
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/02_umap_cohere_embeddings",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "02_umap_cohere_embeddings"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Reducing the Cohere embeddings with UMAP (Figure 7)",
+      "description": "Why Figure 7 reduces the 1,024-dimensional Cohere embeddings to 4 and 10 dimensions, the three ways to do it (truncation, PCA, UMAP), and the UMAP parameters we use, with the resulting scores next to the paper's.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/02_umap_cohere_embeddings.ipynb",
+        "modified_at": "2026-12-07T05:19:03Z"
+      },
+      "content_hash": "sha256:8698552e1a862a88888c5a8b0316432f670659515d28f70c1f9766b5412a2bdd",
+      "size_bytes": 5677225
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/03_openai_embedding_dimensions",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "03_openai_embedding_dimensions"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Smaller OpenAI embeddings: truncation, the API and PCA (Figure 7)",
+      "description": "Why Figure 7 reduces the 3,072-dimensional OpenAI embeddings to 4 and 10 dimensions; why asking the API for K dimensions, the paper's method, is the same as truncating, which is what Figure 7 does; and why PCA, a diagnostic, scores higher.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/03_openai_embedding_dimensions.ipynb",
+        "modified_at": "2026-12-07T05:19:13Z"
+      },
+      "content_hash": "sha256:069eb42f44a8726a54b63b3a4ec055115c1d179038e69ec278d4cc49c2e19c8c",
+      "size_bytes": 10373231
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/04_validate_crsp",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "04_validate_crsp"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Data validation: CRSP",
+      "description": "The checks of the CRSP monthly file and the firm-month table against identities, filter counts, CRSP's own index and coverage through time. Placeholder: the checks are listed, the exhibits are still to be built.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/04_validate_crsp.ipynb",
+        "modified_at": "2026-12-07T05:15:58Z"
+      },
+      "content_hash": "sha256:d92f2fdb1ab6cdca7f9bc56995d1ef67aa00b264b23dcf98275d14bf9b048e47",
+      "size_bytes": 13648
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/05_validate_jkp",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "05_validate_jkp"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Data validation: JKP",
+      "description": "The checks of the JKP firm characteristics: one row per firm-quarter, market equity against our CRSP market cap, the universe filter counts and coverage. Placeholder: the checks are listed, the exhibits are still to be built.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/05_validate_jkp.ipynb",
+        "modified_at": "2026-12-07T05:16:01Z"
+      },
+      "content_hash": "sha256:b634645051b709e61b37107fa4b8475e554f5d8e78d8264d788a00c8b507252a",
+      "size_bytes": 10459
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/06_validate_s12",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "06_validate_s12"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Data validation: S12",
+      "description": "The checks of the S12 fund holdings: the 15 checks of every quarter, filter counts, the sample against WRDS and the paper, and coverage 2002Q1-2025Q4. Placeholder: the checks are listed, the exhibits are still to be built.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/06_validate_s12.ipynb",
+        "modified_at": "2026-12-07T05:16:05Z"
+      },
+      "content_hash": "sha256:fae109482812f5c695945291958fe418a22ca1f1ebd682f001113b1ed62dac0c",
+      "size_bytes": 13153
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/07_validate_s34",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "07_validate_s34"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Data validation: S34",
+      "description": "The checks of the S34 13F holdings: filter counts, ownership, overlap with S12 and coverage through time. Placeholder: the checks are listed, the exhibits (PRs #9 and #39) are still to be added.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/07_validate_s34.ipynb",
+        "modified_at": "2026-12-07T05:16:08Z"
+      },
+      "content_hash": "sha256:259bc8046271aef469c3f9a90aea48c36aabbc566a793592249a8cefeabad724",
+      "size_bytes": 10458
+    }
+  ]
+}

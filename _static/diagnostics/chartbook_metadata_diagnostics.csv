@@ -1,0 +1,5 @@
+Name,Metadata Complete,Object Type,Identifier,Pipeline,Missing Fields,Page Link
+P16. Asset and Investor Embeddings,True,pipeline,juan-de-haro/p16_gabaix_et_al_2026,juan-de-haro/p16_gabaix_et_al_2026,,./pipelines/juan-de-haro--p16_gabaix_et_al_2026_README.html
+"Managed portfolio benchmark results, 2022Q4",True,dataframe,managed_portfolio_results,juan-de-haro/p16_gabaix_et_al_2026,,./dataframes/juan-de-haro--p16_gabaix_et_al_2026/managed_portfolio_results.html
+Relative valuation benchmark results,True,dataframe,relative_valuation_results,juan-de-haro/p16_gabaix_et_al_2026,,./dataframes/juan-de-haro--p16_gabaix_et_al_2026/relative_valuation_results.html
+Return comovement benchmark results,True,dataframe,return_comovement_results,juan-de-haro/p16_gabaix_et_al_2026,,./dataframes/juan-de-haro--p16_gabaix_et_al_2026/return_comovement_results.html
