@@ -1,0 +1,1111 @@
+{
+  "schema": "chartbook/index/v1",
+  "generated_at": "2026-12-07T21:04:15Z",
+  "generator": {
+    "name": "chartbook",
+    "version": "0.6.0"
+  },
+  "root": "juan-de-haro/p16_gabaix_et_al_2026",
+  "records": [
+    {
+      "kind": "Pipeline",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "P16. Asset and Investor Embeddings",
+      "description": "Archived replication and update figures for Asset Embeddings, with notebooks on data validation and sample coverage.",
+      "maintainer": "Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li",
+      "contributors": [
+        "Juan de Haro",
+        "Shuxin Zhang",
+        "Yanne Guo",
+        "Zonglin Li"
+      ],
+      "repo_url": "https://github.com/juan-de-haro/p16_gabaix_et_al_2026",
+      "copyright": "2026",
+      "os_compatibility": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "location": {
+        "kind": "path"
+      },
+      "assets": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure03_rs_variance_explained",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure03_rs_variance_explained_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure04_variance_explained_chars_text",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure04_variance_explained_chars_text_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure06_relative_valuation_emb_plus_chars",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure06_relative_valuation_emb_plus_chars_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure09_return_comovement",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure09_return_comovement_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure10_return_comovement_emb_plus_chars",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure10_return_comovement_emb_plus_chars_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure11_return_comovement_high_dim",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure11_return_comovement_high_dim_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure12_managed_portfolio",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure12_managed_portfolio_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure13_managed_portfolio_high_dim",
+        "juan-de-haro/p16_gabaix_et_al_2026:chart/figure13_managed_portfolio_high_dim_update",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/06_validate_s12",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/07_validate_s34",
+        "juan-de-haro/p16_gabaix_et_al_2026:notebook/08_data_comparison"
+      ],
+      "docs": {
+        "path": "./docs_src/home.md",
+        "content_hash": "sha256:db7e012b9e0fc88e6e97b8eb458f21ef7a58c49d4b78a1dd37e9288679cbce02"
+      },
+      "site_dir": {
+        "path": "docs_src/site"
+      },
+      "site_pages": [
+        "figures.md",
+        "index_toc.md",
+        "notebooks.md"
+      ],
+      "code_changed_at": "2026-12-07T21:04:13Z"
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "figure_archive_inventory"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Inventory of the archived figure files",
+      "description": "One entry for each restored figure. The SHA-256 identifies the original published HTML, including its embedded PNG. This is a file inventory, not the numerical data used to estimate the models.",
+      "location": {
+        "kind": "file",
+        "path": "archive/figure_inventory.csv",
+        "modified_at": "2026-12-07T21:04:13Z"
+      },
+      "content_hash": "sha256:85fb11df3237d1bda9dc2871485dbc306a7d5a155504e04b11c4993bb82a3ed6",
+      "size_bytes": 2321,
+      "glimpse": "Rows: 20\nColumns: 3\n$ figure                <str> 'figure03_rs_variance_explained', 'figure04_variance_explained_chars_text', 'figure05_relative_valuation', 'figure06_relative_valuation_emb_plus_chars', 'figure07_relative_valuation_text'\n$ period                <str> 'Replication', 'Replication', 'Replication', 'Replication', 'Replication'\n$ archived_html_sha256\r <str> 'db77a8212fbe5ff225c67a7add92726263ed17a8b82f05496d81883fc5a98625\\r', 'de53250576f889a08f33c621857d194d0fd1882490d5673b51b5dc862efaf897\\r', '4b6a6a3b8098fa7a69e1cb7630bba9e44e6b454c1035482a81cc8471285cfe02\\r', 'aaaf7db873c1582f6f9c22c22e2020d85bfa31e1a456a77709e261db053971e9\\r', 'ac9dfb2df0a579da0363e4f26fb56bd2e0205ee943015125beb692774de08e17\\r'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "figure",
+          "dtype": "string"
+        },
+        {
+          "name": "period",
+          "dtype": "string"
+        },
+        {
+          "name": "archived_html_sha256\r",
+          "dtype": "string"
+        }
+      ],
+      "sources": [
+        "Earlier public P16 ChartBook figure pages"
+      ],
+      "tags": [
+        "Archive",
+        "Figures"
+      ],
+      "docs": {
+        "text": "Each row identifies an archived project figure and its replication or update period. The digest is computed from the original chart wrapper and its PNG. The underlying research observations are not part of this table.",
+        "content_hash": "sha256:ab7769acc833b9d81abcbf09e89d9b7a4e988bc389eacdaa7e8723e469c54d64"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory#figure",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "figure_archive_inventory",
+        "part": "figure"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory",
+      "column": "figure",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory#period",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "dataframe",
+        "name": "figure_archive_inventory",
+        "part": "period"
+      },
+      "dataframe": "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory",
+      "column": "period",
+      "declared": false
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure03_rs_variance_explained",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure03_rs_variance_explained"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 3: holdings variance explained by the RS embeddings",
+      "description": "Share of the cross-sectional variance of the holdings explained by RS-Binary, RS-Ranks, RS-L-0 and RS-L-Min, for 4 to 128 dimensions",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure03_rs_variance_explained/figure03_rs_variance_explained.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:db77a8212fbe5ff225c67a7add92726263ed17a8b82f05496d81883fc5a98625",
+      "size_bytes": 175996,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Quarterly",
+      "observation_period": "Quarter end, averaged over the quarters of 2005Q1-2022Q4",
+      "series": [
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min"
+      ],
+      "tags": [
+        "Figure",
+        "Recommender System",
+        "Replication"
+      ],
+      "units": "Share of variance",
+      "docs": {
+        "path": "./docs_src/charts/figure03_rs_variance_explained.md",
+        "content_hash": "sha256:1f56f30bed6c2cd1ef494c80e1ece5c3de57fa41b54e5d19e235953d221e1f17"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure03_rs_variance_explained_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure03_rs_variance_explained_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 3 (update): holdings variance explained by the RS embeddings",
+      "description": "Share of the cross-sectional variance of the holdings explained by RS-Binary, RS-Ranks, RS-L-0 and RS-L-Min, for 4 to 128 dimensions",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure03_rs_variance_explained_update/figure03_rs_variance_explained_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:7a3e3bf0fa5effc3f85b1279775f6c8a875a4eb36a0d68c582237cc2eba1f887",
+      "size_bytes": 181450,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Quarterly",
+      "observation_period": "Quarter end, averaged over the quarters of 2023Q1-2025Q4",
+      "series": [
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min"
+      ],
+      "tags": [
+        "Figure",
+        "Recommender System",
+        "Update"
+      ],
+      "units": "Share of variance",
+      "docs": {
+        "path": "./docs_src/charts/figure03_rs_variance_explained.md",
+        "content_hash": "sha256:1f56f30bed6c2cd1ef494c80e1ece5c3de57fa41b54e5d19e235953d221e1f17"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure04_variance_explained_chars_text",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure04_variance_explained_chars_text"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 4: variance explained by holdings, characteristics and text",
+      "description": "R-squared of holdings, JKP characteristics and text embeddings on the first K factors of each way of describing firms, 2022Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure04_variance_explained_chars_text/figure04_variance_explained_chars_text.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:de53250576f889a08f33c621857d194d0fd1882490d5673b51b5dc862efaf897",
+      "size_bytes": 359768,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2022Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "Holdings-based",
+        "JKP",
+        "Cohere",
+        "OpenAI",
+        "Placebo"
+      ],
+      "tags": [
+        "Figure",
+        "Embeddings",
+        "Replication"
+      ],
+      "units": "R-squared",
+      "docs": {
+        "path": "./docs_src/charts/figure04_variance_explained_chars_text.md",
+        "content_hash": "sha256:fe3a179909c2cc19408b92b76a232d06a52cf48e276ce5bdaf935bc87eabbd24"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure04_variance_explained_chars_text_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure04_variance_explained_chars_text_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 4 (update): variance explained by holdings, characteristics and text",
+      "description": "R-squared of holdings, JKP characteristics and text embeddings on the first K factors of each way of describing firms, 2025Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure04_variance_explained_chars_text_update/figure04_variance_explained_chars_text_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:80f4f11bbf0227bdaff5940a117b80d8265304655b7dfa9b2677aa202b7e59c4",
+      "size_bytes": 360870,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2025Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "Holdings-based",
+        "JKP",
+        "Cohere",
+        "OpenAI",
+        "Placebo"
+      ],
+      "tags": [
+        "Figure",
+        "Embeddings",
+        "Update"
+      ],
+      "units": "R-squared",
+      "docs": {
+        "path": "./docs_src/charts/figure04_variance_explained_chars_text.md",
+        "content_hash": "sha256:fe3a179909c2cc19408b92b76a232d06a52cf48e276ce5bdaf935bc87eabbd24"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure05_relative_valuation"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 5: relative valuation benchmark, base and large models",
+      "description": "Out-of-sample R-squared of the valuation residual on each model's asset embeddings, at 4 and 10 dimensions, averaged over 2005Q1-2022Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure05_relative_valuation/figure05_relative_valuation.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:4b6a6a3b8098fa7a69e1cb7630bba9e44e6b454c1035482a81cc8471285cfe02",
+      "size_bytes": 95374,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Quarterly",
+      "observation_period": "Quarter end, averaged over the quarters of 2005Q1-2022Q4 in the sample",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Relative Valuation",
+        "Replication"
+      ],
+      "units": "Out-of-sample R-squared (RV, eq. 15)",
+      "docs": {
+        "path": "./docs_src/charts/figure05_relative_valuation.md",
+        "content_hash": "sha256:7ab262468192ce98dd6eab1e449976ea4248f65f48b5ece4c3c214b6aa0ab1a4"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure05_relative_valuation_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 5 (update): relative valuation benchmark, base and large models",
+      "description": "Out-of-sample R-squared of the valuation residual on each model's asset embeddings, at 4 and 10 dimensions, averaged over 2023Q1-2025Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure05_relative_valuation_update/figure05_relative_valuation_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:c30a7ad151be7d0746e883a4905bb534e36c2ed41486e895580affe11c29c23d",
+      "size_bytes": 95868,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Quarterly",
+      "observation_period": "Quarter end, averaged over the quarters of 2023Q1-2025Q4 in the sample",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Relative Valuation",
+        "Update"
+      ],
+      "units": "Out-of-sample R-squared (RV, eq. 15)",
+      "docs": {
+        "path": "./docs_src/charts/figure05_relative_valuation.md",
+        "content_hash": "sha256:7ab262468192ce98dd6eab1e449976ea4248f65f48b5ece4c3c214b6aa0ab1a4"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure06_relative_valuation_emb_plus_chars",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure06_relative_valuation_emb_plus_chars"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 6: relative valuation, embeddings plus characteristics",
+      "description": "RV of each 10-dimensional embedding model alone and combined with the four characteristics, averaged over 2005Q1-2022Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure06_relative_valuation_emb_plus_chars/figure06_relative_valuation_emb_plus_chars.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:aaaf7db873c1582f6f9c22c22e2020d85bfa31e1a456a77709e261db053971e9",
+      "size_bytes": 100484,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Quarterly",
+      "observation_period": "Quarter end, averaged over the quarters of 2005Q1-2022Q4 in the sample",
+      "series": [
+        "Embeddings",
+        "Embeddings plus characteristics"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Relative Valuation",
+        "Replication"
+      ],
+      "units": "Out-of-sample R-squared (RV, eq. 15)",
+      "docs": {
+        "path": "./docs_src/charts/figure06_relative_valuation_emb_plus_chars.md",
+        "content_hash": "sha256:c7ccc407e47575210f41665df9184df2f1660303a3c17d9c5ff9a35f1e3ad25c"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure06_relative_valuation_emb_plus_chars_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure06_relative_valuation_emb_plus_chars_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 6 (update): relative valuation, embeddings plus characteristics",
+      "description": "RV of each 10-dimensional embedding model alone and combined with the four characteristics, averaged over 2023Q1-2025Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure06_relative_valuation_emb_plus_chars_update/figure06_relative_valuation_emb_plus_chars_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:7bd5ccdc50323107cbb9a1d3ff763785e8e15c9a937957222d060b898b7631c4",
+      "size_bytes": 102146,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Quarterly",
+      "observation_period": "Quarter end, averaged over the quarters of 2023Q1-2025Q4 in the sample",
+      "series": [
+        "Embeddings",
+        "Embeddings plus characteristics"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Relative Valuation",
+        "Update"
+      ],
+      "units": "Out-of-sample R-squared (RV, eq. 15)",
+      "docs": {
+        "path": "./docs_src/charts/figure06_relative_valuation_emb_plus_chars.md",
+        "content_hash": "sha256:c7ccc407e47575210f41665df9184df2f1660303a3c17d9c5ff9a35f1e3ad25c"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure07_relative_valuation_text"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 7: relative valuation, text-based embeddings",
+      "description": "RV of the holdings-based and text-based embeddings (Cohere by UMAP, OpenAI by truncation) at 4 and 10 dimensions, one cross section, 2022Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure07_relative_valuation_text/figure07_relative_valuation_text.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:ac9dfb2df0a579da0363e4f26fb56bd2e0205ee943015125beb692774de08e17",
+      "size_bytes": 87744,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2022Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec",
+        "Cohere",
+        "OpenAI"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Relative Valuation",
+        "Text",
+        "Replication"
+      ],
+      "units": "Out-of-sample R-squared (RV, eq. 15)",
+      "docs": {
+        "path": "./docs_src/charts/figure07_relative_valuation_text.md",
+        "content_hash": "sha256:e43c02f87bf627bfd2e37d0122d8c183c60e5b1b0526e87ff108df6aa05bcee3"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure07_relative_valuation_text_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 7 (update): relative valuation, text-based embeddings",
+      "description": "RV of the holdings-based and text-based embeddings (Cohere by UMAP, OpenAI by truncation) at 4 and 10 dimensions, one cross section, 2025Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure07_relative_valuation_text_update/figure07_relative_valuation_text_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:974b5b96557cd5b566dd6daba2e2105a6bc496d88acc90564dd35c6262f23420",
+      "size_bytes": 87738,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2025Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec",
+        "Cohere",
+        "OpenAI"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Relative Valuation",
+        "Text",
+        "Update"
+      ],
+      "units": "Out-of-sample R-squared (RV, eq. 15)",
+      "docs": {
+        "path": "./docs_src/charts/figure07_relative_valuation_text.md",
+        "content_hash": "sha256:e43c02f87bf627bfd2e37d0122d8c183c60e5b1b0526e87ff108df6aa05bcee3"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure09_return_comovement",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure09_return_comovement"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 9: return comovement benchmark, base and large models",
+      "description": "Out-of-sample R-squared of monthly returns in quarter t on the asset embeddings of quarter t - 1, at 6 and 10 dimensions",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure09_return_comovement/figure09_return_comovement.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:cedc39d65c008eb6d7f55fdedb3b1cc7e5e1daac721567144d081e6619339591",
+      "size_bytes": 100076,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Monthly returns, quarterly embeddings",
+      "observation_period": "Month end, pooled over the return quarters of 2005Q2-2022Q4 in the sample",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Return Comovement",
+        "Replication"
+      ],
+      "units": "Out-of-sample R-squared (RC, eq. 17)",
+      "docs": {
+        "path": "./docs_src/charts/figure09_return_comovement.md",
+        "content_hash": "sha256:da2fae19af44ebe2866b819182b40194ce1910b1991d4dbe4b9d4c5f10d72e02"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure09_return_comovement_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure09_return_comovement_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 9 (update): return comovement benchmark, base and large models",
+      "description": "Out-of-sample R-squared of monthly returns in quarter t on the asset embeddings of quarter t - 1, at 6 and 10 dimensions",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure09_return_comovement_update/figure09_return_comovement_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:81c0ead1758db725d3457759d5c4e93987f4b57ab129cca00a034bb042677c63",
+      "size_bytes": 100966,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Monthly returns, quarterly embeddings",
+      "observation_period": "Month end, pooled over the return quarters of 2023Q2-2025Q4 in the sample",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Return Comovement",
+        "Update"
+      ],
+      "units": "Out-of-sample R-squared (RC, eq. 17)",
+      "docs": {
+        "path": "./docs_src/charts/figure09_return_comovement.md",
+        "content_hash": "sha256:da2fae19af44ebe2866b819182b40194ce1910b1991d4dbe4b9d4c5f10d72e02"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure10_return_comovement_emb_plus_chars",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure10_return_comovement_emb_plus_chars"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 10: return comovement, embeddings plus characteristics",
+      "description": "RC of each 10-dimensional embedding model alone and combined with the six characteristics",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure10_return_comovement_emb_plus_chars/figure10_return_comovement_emb_plus_chars.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:c7fbe7a0cf9113c09601fb15a1d36e7d1560c514dd380cc41d5e1b2d68303759",
+      "size_bytes": 100966,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Monthly returns, quarterly embeddings",
+      "observation_period": "Month end, pooled over the return quarters of 2005Q2-2022Q4 in the sample",
+      "series": [
+        "Embeddings",
+        "Embeddings plus characteristics"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Return Comovement",
+        "Replication"
+      ],
+      "units": "Out-of-sample R-squared (RC, eq. 17)",
+      "docs": {
+        "path": "./docs_src/charts/figure10_return_comovement_emb_plus_chars.md",
+        "content_hash": "sha256:e9acedf853ddecf9fa1f503a7bec1ef7eaf0d589376f890d79ae9f110c372052"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure10_return_comovement_emb_plus_chars_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure10_return_comovement_emb_plus_chars_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 10 (update): return comovement, embeddings plus characteristics",
+      "description": "RC of each 10-dimensional embedding model alone and combined with the six characteristics",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure10_return_comovement_emb_plus_chars_update/figure10_return_comovement_emb_plus_chars_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:e7e2b86011f9ece9b421e67ae3b2015c87cf0a8c136514b45fe1dcd61c7816e5",
+      "size_bytes": 101824,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Monthly returns, quarterly embeddings",
+      "observation_period": "Month end, pooled over the return quarters of 2023Q2-2025Q4 in the sample",
+      "series": [
+        "Embeddings",
+        "Embeddings plus characteristics"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Return Comovement",
+        "Update"
+      ],
+      "units": "Out-of-sample R-squared (RC, eq. 17)",
+      "docs": {
+        "path": "./docs_src/charts/figure10_return_comovement_emb_plus_chars.md",
+        "content_hash": "sha256:e9acedf853ddecf9fa1f503a7bec1ef7eaf0d589376f890d79ae9f110c372052"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure11_return_comovement_high_dim",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure11_return_comovement_high_dim"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 11: return comovement at high dimensions",
+      "description": "RC of the RS-L-Min embeddings at 4 to 128 dimensions with its 95% bootstrap band, against the paper's RS-L-Min and OS-BERT",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure11_return_comovement_high_dim/figure11_return_comovement_high_dim.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:2e66bff02ca199053c69e6832b37e03d757447404c05878d15ce3d7cae7ae4ea",
+      "size_bytes": 154058,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Monthly returns, quarterly embeddings",
+      "observation_period": "Month end, pooled over the return quarters of 2005Q2-2022Q4 in the sample",
+      "series": [
+        "RS-L-Min",
+        "RS-L-Min (paper)",
+        "OS-BERT (paper)"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Return Comovement",
+        "Replication"
+      ],
+      "units": "Out-of-sample R-squared (RC, eq. 17)",
+      "docs": {
+        "path": "./docs_src/charts/figure11_return_comovement_high_dim.md",
+        "content_hash": "sha256:87fb658880aaf26aa99a02cd5f0483d813c857694186052464c43e57c9690ff3"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure11_return_comovement_high_dim_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure11_return_comovement_high_dim_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 11 (update): return comovement at high dimensions",
+      "description": "RC of the RS-L-Min embeddings at 4 to 128 dimensions with its 95% bootstrap band, against the paper's RS-L-Min and OS-BERT",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure11_return_comovement_high_dim_update/figure11_return_comovement_high_dim_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:045d458af891fb7b17547b45ceec190c5cfd92551ab31b8682ad7e10880b8f14",
+      "size_bytes": 144472,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Monthly returns, quarterly embeddings",
+      "observation_period": "Month end, pooled over the return quarters of 2023Q2-2025Q4 in the sample",
+      "series": [
+        "RS-L-Min",
+        "RS-L-Min (paper)",
+        "OS-BERT (paper)"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Return Comovement",
+        "Update"
+      ],
+      "units": "Out-of-sample R-squared (RC, eq. 17)",
+      "docs": {
+        "path": "./docs_src/charts/figure11_return_comovement_high_dim.md",
+        "content_hash": "sha256:87fb658880aaf26aa99a02cd5f0483d813c857694186052464c43e57c9690ff3"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure12_managed_portfolio",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure12_managed_portfolio"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 12: managed portfolio benchmark, base and large models",
+      "description": "How well each model predicts a held-out fund's second largest position from its other positions, at 6 and 10 dimensions, 2022Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure12_managed_portfolio/figure12_managed_portfolio.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:e51fe08e4c7499fc3b9e6a6b606e550139168a6d0533585db87362957ab36613",
+      "size_bytes": 88408,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2022Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Managed Portfolio",
+        "Replication"
+      ],
+      "units": "MP score (eq. 19): 0 for a uniform guess, 1 for a perfect one",
+      "docs": {
+        "path": "./docs_src/charts/figure12_managed_portfolio.md",
+        "content_hash": "sha256:220ac32d320e4cc7599ff607e1211cf4406c14bbcb86beea341cc7d05ff290bf"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure12_managed_portfolio_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure12_managed_portfolio_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 12 (update): managed portfolio benchmark, base and large models",
+      "description": "How well each model predicts a held-out fund's second largest position from its other positions, at 6 and 10 dimensions, 2025Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure12_managed_portfolio_update/figure12_managed_portfolio_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:4a994716945f413088e3f7851ee0cc9b3cf49efbe5d01ff9e274c35163cc8619",
+      "size_bytes": 87898,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2025Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "Placebo",
+        "Beta",
+        "Chars",
+        "RS-Binary",
+        "RS-Ranks",
+        "RS-L-0",
+        "RS-L-Min",
+        "RS-L",
+        "Word2Vec"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Managed Portfolio",
+        "Update"
+      ],
+      "units": "MP score (eq. 19): 0 for a uniform guess, 1 for a perfect one",
+      "docs": {
+        "path": "./docs_src/charts/figure12_managed_portfolio.md",
+        "content_hash": "sha256:220ac32d320e4cc7599ff607e1211cf4406c14bbcb86beea341cc7d05ff290bf"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure13_managed_portfolio_high_dim",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure13_managed_portfolio_high_dim"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 13: managed portfolio benchmark at high dimensions",
+      "description": "MP of the RS-L-Min embeddings at 4 to 128 dimensions with its 95% bootstrap band, against the paper's RS-L-Min and PS-BERT, 2022Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure13_managed_portfolio_high_dim/figure13_managed_portfolio_high_dim.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:ae317cfdaab4bf3eacba43d9687ba8a5b6db57207acc0cc71ae8130fba6c629c",
+      "size_bytes": 108978,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2022Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "RS-L-Min",
+        "RS-L-Min (paper)",
+        "PS-BERT (paper)"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Managed Portfolio",
+        "Replication"
+      ],
+      "units": "MP score (eq. 19): 0 for a uniform guess, 1 for a perfect one",
+      "docs": {
+        "path": "./docs_src/charts/figure13_managed_portfolio_high_dim.md",
+        "content_hash": "sha256:723e1b9dbff32b0d72d5fa84b42ace6e315a6b31d70d3d22df576528b5d09eb0"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:chart/figure13_managed_portfolio_high_dim_update",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "chart",
+        "name": "figure13_managed_portfolio_high_dim_update"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Figure 13 (update): managed portfolio benchmark at high dimensions",
+      "description": "MP of the RS-L-Min embeddings at 4 to 128 dimensions with its 95% bootstrap band, against the paper's RS-L-Min and PS-BERT, 2025Q4",
+      "location": {
+        "kind": "file",
+        "path": "./_output/figures/figure13_managed_portfolio_high_dim_update/figure13_managed_portfolio_high_dim_update.html",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:9dbbb60a5d1ff9dcd615533e581c8ce2c9b84530a1cb76b655a2cd8d6fe6f1ae",
+      "size_bytes": 108732,
+      "inputs": [
+        "juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory"
+      ],
+      "frequency": "Single cross section (2025Q4)",
+      "observation_period": "Quarter end",
+      "series": [
+        "RS-L-Min",
+        "RS-L-Min (paper)",
+        "PS-BERT (paper)"
+      ],
+      "tags": [
+        "Figure",
+        "Benchmark",
+        "Managed Portfolio",
+        "Update"
+      ],
+      "units": "MP score (eq. 19): 0 for a uniform guess, 1 for a perfect one",
+      "docs": {
+        "path": "./docs_src/charts/figure13_managed_portfolio_high_dim.md",
+        "content_hash": "sha256:723e1b9dbff32b0d72d5fa84b42ace6e315a6b31d70d3d22df576528b5d09eb0"
+      }
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/06_validate_s12",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "06_validate_s12"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Data validation: S12",
+      "description": "The checks of the S12 fund holdings: the 15 checks of every quarter, filter counts, the sample against WRDS and the paper, and coverage 2002Q1-2025Q4. Placeholder: the checks are listed, the exhibits are still to be built.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/06_validate_s12.ipynb",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:301c60e380662eb2343aba80d5844cd09d98a4ce7cda3cc6e5b158db7c384bd6",
+      "size_bytes": 9825
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/07_validate_s34",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "07_validate_s34"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "Data validation: S34",
+      "description": "The checks of the S34 13F holdings: the counts after each cleaning and preprocessing step, coverage through time with the two Thomson Reuters changes, and the overlap with S12 in the fund-to-manager mapping.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/07_validate_s34.ipynb",
+        "modified_at": "2026-12-07T21:04:12Z"
+      },
+      "content_hash": "sha256:618991ed9108731bfd992e1d32a954f3dd9f6671eff00c793c03bef4d85be65e",
+      "size_bytes": 174077
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "juan-de-haro/p16_gabaix_et_al_2026:notebook/08_data_comparison",
+      "ref": {
+        "scope": "juan-de-haro",
+        "pipeline": "p16_gabaix_et_al_2026",
+        "kind": "notebook",
+        "name": "08_data_comparison"
+      },
+      "pipeline": "juan-de-haro/p16_gabaix_et_al_2026",
+      "name": "The data-comparison extension: S12 and S34",
+      "description": "Sample construction, coverage, overlap diagnostics, and relative valuation comparisons using S12 and S34 holdings.",
+      "location": {
+        "kind": "file",
+        "path": "_output/notebooks/08_data_comparison.ipynb",
+        "modified_at": "2026-12-07T21:04:13Z"
+      },
+      "content_hash": "sha256:739468018356e5ff002e0cd60aff6694e5ed74a8383b74ddc093f60af4540588",
+      "size_bytes": 190189
+    }
+  ]
+}

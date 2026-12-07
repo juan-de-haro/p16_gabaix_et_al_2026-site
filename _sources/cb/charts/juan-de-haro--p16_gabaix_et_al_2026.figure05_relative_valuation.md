@@ -1,0 +1,160 @@
+---
+date: "2026-12-07 15:04:12"
+tags: "Earlier public P16 ChartBook figure pages"
+category: "Figure, Benchmark, Relative Valuation, Replication"
+---
+
+# Chart: Figure 5: relative valuation benchmark, base and large models
+Out-of-sample R-squared of the valuation residual on each model's asset embeddings, at 4 and 10 dimensions, averaged over 2005Q1-2022Q4
+
+
+```{raw} html
+<p class="cb-freshness">Chart updated <time class="cb-relative-time" datetime="2026-12-07T21:04:12+00:00" title="2026-12-07 21:04 UTC">2026-12-07</time> · Data updated <time class="cb-relative-time" datetime="2026-12-07T21:04:13+00:00" title="2026-12-07 21:04 UTC">2026-12-07</time></p>
+```
+
+
+## Chart
+```{raw} html
+<iframe src="../../_static/juan-de-haro--p16_gabaix_et_al_2026/figure05_relative_valuation.html" height="500px" width="100%"></iframe>
+
+<p style="text-align: center;">Sources: Earlier public P16 ChartBook figure pages</p>
+```
+[Full Screen Chart](../download_chart/juan-de-haro--p16_gabaix_et_al_2026/figure05_relative_valuation.html)
+
+
+
+
+Reproduces Figure 5 of Gabaix, Koijen, Richmond and Yogo (Section 7.1), the
+relative valuation benchmark. The asset embeddings of quarter t explain the
+valuation residual of quarter t (log market equity net of log book equity,
+eq. 13) in a ridge regression fitted on 80% of the firms. The RV score (eq. 15)
+is the out-of-sample R-squared on the other 20%.
+
+Each embedding model is drawn at the base dimension (4, the number of
+characteristics) and the large one (10). Placebo, Beta and Chars are single
+bars, as in the paper. Scores are the mean over the quarters of the period:
+2005Q1–2022Q4, the paper's sample, in the replication, and 2023Q1–2025Q4 in
+the update (`PERIODS` in `src/settings.py`).
+
+How to read it:
+
+- The short dark marks are the paper's values, read from the coordinates of
+  its bars in the PDF. The update keeps them as the reference.
+- With more than one quarter, the whiskers are ±1.96 standard errors of the
+  mean over quarters.
+- A model with no result is left out and named in the subtitle: Word2Vec,
+  which is not estimated yet.
+
+Made by `doit figures:figure05_relative_valuation` and, for the update,
+`doit figures:figure05_relative_valuation_update` (`src/plots/plot_figure5.py` with
+`--period`). Both
+read the dataframe `relative_valuation_results`, its `replication` or `update`
+window, and write the PNG, a PDF and the plotted values to their folder in
+`_output/figures/`.
+
+
+**About this archive.** This page displays the original published figure. Its linked inventory identifies the archived HTML by file hash. The numerical source tables are not distributed in this edition.
+
+
+
+
+## Provenance
+
+
+
+What this is, where it is, what made it and from what, as `index.json` records it.
+
+| | |
+|--------------------------------|--------------------------------------------------------------------------------------|
+| What                           | Chart `juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation`, of pipeline `juan-de-haro/p16_gabaix_et_al_2026`     |
+| Where                          | `./_output/figures/figure05_relative_valuation/figure05_relative_valuation.html`                                                                 |
+| Content                        | `sha256:4b6a6a3b8098fa7a69e1cb7630bba9e44e6b454c1035482a81cc8471285cfe02` · 95,374 bytes                                                               |
+
+
+**Made from:**
+
+- `juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory`: now at `sha256:85fb11df3237…`
+
+
+
+
+
+## Chart Specs
+
+| Chart Name             | Figure 5: relative valuation benchmark, base and large models                                                   |
+|------------------------|------------------------------------------------------------|
+| Chart ID               | figure05_relative_valuation                                               |
+| Tags                   | Figure, Benchmark, Relative Valuation, Replication                                      |
+| Data Frequency         | Quarterly                                              |
+| Observation Period     | Quarter end, averaged over the quarters of 2005Q1-2022Q4 in the sample                                     |
+| Units                  | Out-of-sample R-squared (RV, eq. 15)                                                  |
+| Data Series            | Placebo, Beta, Chars, RS-Binary, RS-Ranks, RS-L-0, RS-L-Min, RS-L, Word2Vec                                            |
+| HTML Chart             | [HTML](../download_chart/juan-de-haro--p16_gabaix_et_al_2026/figure05_relative_valuation.html)    |
+
+
+## Dataframe Manifest
+
+| Dataframe Name                 | Inventory of the archived figure files                                                          |
+|--------------------------------|--------------------------------------------------------------------------------------|
+| Dataframe ID                   | [figure_archive_inventory](../dataframes/juan-de-haro--p16_gabaix_et_al_2026/figure_archive_inventory.md)                                       |
+| Sources                        | Earlier public P16 ChartBook figure pages                                          |
+| Tags                           | Archive, Figures                                             |
+| Dataframe Path                 | `archive/figure_inventory.csv`                                                        |
+
+
+**Linked Charts:**
+
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure03_rs_variance_explained](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure03_rs_variance_explained.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure03_rs_variance_explained_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure03_rs_variance_explained_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure04_variance_explained_chars_text](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure04_variance_explained_chars_text.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure04_variance_explained_chars_text_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure04_variance_explained_chars_text_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure05_relative_valuation.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure05_relative_valuation_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure05_relative_valuation_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure06_relative_valuation_emb_plus_chars](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure06_relative_valuation_emb_plus_chars.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure06_relative_valuation_emb_plus_chars_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure06_relative_valuation_emb_plus_chars_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure07_relative_valuation_text.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure07_relative_valuation_text_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure07_relative_valuation_text_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure09_return_comovement](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure09_return_comovement.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure09_return_comovement_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure09_return_comovement_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure10_return_comovement_emb_plus_chars](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure10_return_comovement_emb_plus_chars.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure10_return_comovement_emb_plus_chars_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure10_return_comovement_emb_plus_chars_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure11_return_comovement_high_dim](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure11_return_comovement_high_dim.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure11_return_comovement_high_dim_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure11_return_comovement_high_dim_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure12_managed_portfolio](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure12_managed_portfolio.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure12_managed_portfolio_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure12_managed_portfolio_update.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure13_managed_portfolio_high_dim](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure13_managed_portfolio_high_dim.md)
+
+- [juan-de-haro/p16_gabaix_et_al_2026:chart/figure13_managed_portfolio_high_dim_update](../charts/juan-de-haro--p16_gabaix_et_al_2026.figure13_managed_portfolio_high_dim_update.md)
+
+
+
+## Pipeline Manifest
+
+| Pipeline Name                   | P16. Asset and Investor Embeddings                       |
+|---------------------------------|--------------------------------------------------------|
+| Pipeline ID                     | [juan-de-haro/p16_gabaix_et_al_2026](../../index.md)              |
+| Maintainer                      | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li               |
+| Contributors                    | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li |
+| Repository                     | https://github.com/juan-de-haro/p16_gabaix_et_al_2026                  |
+| OS Compatibility                | Windows, Linux, macOS |
+| Linked Dataframes               |  [juan-de-haro/p16_gabaix_et_al_2026:figure_archive_inventory](../dataframes/juan-de-haro--p16_gabaix_et_al_2026/figure_archive_inventory.md)<br>  |
+
