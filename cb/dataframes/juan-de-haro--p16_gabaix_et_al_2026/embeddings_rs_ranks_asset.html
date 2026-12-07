@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dataframe: juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_ranks_asset - RS-Ranks asset embeddings &#8212; P16. Asset and Investor Embeddings</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=1e83680c" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+
+    <script src="../../../_static/documentation_options.js?v=b9472d72"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/embeddings_rs_ranks_asset';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="../../../_static/chartbook-freshness.js?v=8268199e"></script>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Dataframe: juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_ranks_investor - RS-Ranks investor embeddings" href="embeddings_rs_ranks_investor.html" />
+    <link rel="prev" title="Dataframe: juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_binary_components - RS-Binary explained variance" href="embeddings_rs_binary_components.html" /> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+     
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="P16. Asset and Investor Embeddings - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="P16. Asset and Investor Embeddings - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../index.html">
+                    P16. Asset and Investor Embeddings
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Start here</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../overview.html">Overview</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../figures.html">Figures and Tables</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../figures/plotted_values.html">Plotted values of the figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="figure03_rs_variance_explained.html">Figure 3: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure03_rs_variance_explained_update.html">Figure 3 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure04_variance_explained_chars_text.html">Figure 4: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure04_variance_explained_chars_text_update.html">Figure 4 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="table02_openai_nearest_firms.html">Table 2: the ten closest firms by their OpenAI embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="table02_openai_nearest_firms_update.html">Table 2 (update): the ten closest firms by their OpenAI embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure05_relative_valuation.html">Figure 5: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure05_relative_valuation_update.html">Figure 5 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure06_relative_valuation_emb_plus_chars.html">Figure 6: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure06_relative_valuation_emb_plus_chars_update.html">Figure 6 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure07_relative_valuation_text.html">Figure 7: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure07_relative_valuation_text_update.html">Figure 7 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure09_return_comovement.html">Figure 9: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure09_return_comovement_update.html">Figure 9 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure10_return_comovement_emb_plus_chars.html">Figure 10: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure10_return_comovement_emb_plus_chars_update.html">Figure 10 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure11_return_comovement_high_dim.html">Figure 11: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure11_return_comovement_high_dim_update.html">Figure 11 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure12_managed_portfolio.html">Figure 12: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure12_managed_portfolio_update.html">Figure 12 (update): plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure13_managed_portfolio_high_dim.html">Figure 13: plotted values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="figure13_managed_portfolio_high_dim_update.html">Figure 13 (update): plotted values</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../benchmarks.html">Benchmarks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../benchmarks/results.html">Benchmark results</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="relative_valuation_results.html">Relative valuation benchmark results</a></li>
+<li class="toctree-l3"><a class="reference internal" href="return_comovement_results.html">Return comovement benchmark results</a></li>
+<li class="toctree-l3"><a class="reference internal" href="managed_portfolio_results.html">Managed portfolio benchmark results, 2022Q4</a></li>
+<li class="toctree-l3"><a class="reference internal" href="managed_portfolio_results_update.html">Managed portfolio benchmark results, 2025Q4</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../../../data.html">Data</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../data/clean_tables.html">Layer 2: clean tables</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="holdings_s12.html">S12 fund holdings, clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="investors_s12.html">S12 funds, clean</a></li>
+<li class="toctree-l3"><a class="reference internal" href="firm_quarterly_jkp.html">JKP firm characteristics</a></li>
+<li class="toctree-l3"><a class="reference internal" href="firm_quarterly_jkp_full.html">JKP firm characteristics, all 153</a></li>
+<li class="toctree-l3"><a class="reference internal" href="firm_monthly.html">CRSP firm returns and market cap, monthly</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../data/common_sample.html">Layer 3: the common sample</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_holdings.html">Holdings, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_investors.html">Investors, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_firm_quarterly.html">Firm characteristics, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_firm_quarterly_jkp_full.html">Firm characteristics, all 153, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_firm_names.html">Firm names, common sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preprocessed_filter_log.html">Filter log, common sample</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 current active has-children"><a class="reference internal" href="../../../data/embeddings.html">Layer 4: embeddings</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_binary_asset.html">RS-Binary asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_binary_investor.html">RS-Binary investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_binary_components.html">RS-Binary explained variance</a></li>
+<li class="toctree-l3 current active"><a aria-current="page" class="current reference internal" href="#">RS-Ranks asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_ranks_investor.html">RS-Ranks investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_ranks_components.html">RS-Ranks explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_0_asset.html">RS-L-0 asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_0_investor.html">RS-L-0 investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_0_components.html">RS-L-0 explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_min_asset.html">RS-L-Min asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_min_investor.html">RS-L-Min investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_min_components.html">RS-L-Min explained variance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k4_asset.html">RS-L (K = 4) asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k4_investor.html">RS-L (K = 4) investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k6_asset.html">RS-L (K = 6) asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k6_investor.html">RS-L (K = 6) investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k10_asset.html">RS-L (K = 10) asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_rs_l_k10_investor.html">RS-L (K = 10) investor embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_placebo_asset.html">Placebo asset embeddings</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_openai_asset.html">OpenAI text embeddings of the firm names</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../files/juan-de-haro--p16_gabaix_et_al_2026/openai_metadata.html">OpenAI embeddings: run metadata</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddings_cohere_asset.html">Cohere text embeddings of the firm names</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../files/juan-de-haro--p16_gabaix_et_al_2026/cohere_metadata.html">Cohere embeddings: run metadata</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Project Notes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../project_overview.html">Project Overview</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../project_overview/goals.html">Goals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../project_overview/data_sources.html">Data Sources</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../project_overview/methodology.html">Methodology</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../data_validation.html">Data Validation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../data_validation/s12.html">Validation of the S12 sample</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="s12_quarterly_coverage.html">S12 coverage by quarter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="s12_validation_by_quarter.html">S12 validation checks by quarter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="s12_exceptions.html">S12 ownership exceptions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../files/juan-de-haro--p16_gabaix_et_al_2026/s12_quality_reports.html">S12 quality reports</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Notebooks 📖</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/01_example_notebook_interactive.html">Example Notebook Interactive</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/02_umap_cohere_embeddings.html">Reducing the Cohere embeddings with UMAP (Figure 7)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/03_openai_embedding_dimensions.html">Smaller OpenAI embeddings: truncation, the API and PCA (Figure 7)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/04_validate_crsp.html">Data validation: CRSP</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/05_validate_jkp.html">Data validation: JKP</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/06_validate_s12.html">Data validation: S12</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/07_validate_s34.html">Data validation: S34</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/juan-de-haro--p16_gabaix_et_al_2026/08_data_comparison.html">The data-comparison extension: S12 and S34</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Pipeline Charts 📈</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../charts.html">Chart List</a></li>
+</ul>
+
+    </div>
+</nav></div>
+        <div class="sidebar-primary-item">
+<div class="ablog-sidebar-item ablog__categories">
+  <h3>
+    <a href="../../charts/index/category.html">Categories</a>
+  </h3>
+  <ul>
+     
+    <li>
+      <a href="../../charts/index/category/benchmark.html">Benchmark (16)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/embeddings.html">Embeddings (2)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/figure.html">Figure (20)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/managed-portfolio.html">Managed Portfolio (4)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/recommender-system.html">Recommender System (2)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/relative-valuation.html">Relative Valuation (6)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/replication.html">Replication (10)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/return-comovement.html">Return Comovement (6)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/text.html">Text (2)</a>
+    </li>
+      
+    <li>
+      <a href="../../charts/index/category/update.html">Update (10)</a>
+    </li>
+     
+  </ul>
+</div>
+</div>
+        <div class="sidebar-primary-item">
+<div class="ablog-sidebar-item ablog__tagcloud">
+  <link
+    rel="stylesheet"
+    href="../../../_static/ablog/tagcloud.css"
+    type="text/css"
+  />
+  <h3><a href="../../charts/index/tag.html">Tags</a></h3>
+  <ul class="ablog-cloud">
+     
+    <li class="ablog-cloud ablog-cloud-4">
+      <a href="../../charts/index/tag/crsp.html">CRSP</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/cohere-embed-api.html">Cohere embed API</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-4">
+      <a href="../../charts/index/tag/jkp-global-factor-data.html">JKP Global Factor Data</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/openai-embeddings-api.html">OpenAI embeddings API</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-5">
+      <a href="../../charts/index/tag/thomson-reuters-s12-mutual-fund-holdings.html">Thomson Reuters S12 mutual fund holdings</a>
+    </li>
+     
+  </ul>
+</div>
+</div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../../_sources/cb/dataframes/juan-de-haro--p16_gabaix_et_al_2026/embeddings_rs_ranks_asset.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Dataframe: juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_ranks_asset - RS-Ranks asset embeddings</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rs-l-k-4-6-and-10">RS-L (K = 4, 6 and 10)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#parts">Parts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                   <section class="tex2jax_ignore mathjax_ignore" id="dataframe-juan-de-haro-p16-gabaix-et-al-2026-embeddings-rs-ranks-asset-rs-ranks-asset-embeddings">
+<h1>Dataframe: <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_ranks_asset</span></code> - RS-Ranks asset embeddings<a class="headerlink" href="#dataframe-juan-de-haro-p16-gabaix-et-al-2026-embeddings-rs-ranks-asset-rs-ranks-asset-embeddings" title="Link to this heading">#</a></h1>
+<p class="cb-freshness">Data updated <time class="cb-relative-time" datetime="2026-12-07T02:39:13+00:00" title="2026-12-07 02:39 UTC">2026-12-07</time></p><p>The recommender system (RS) embeddings of Section 3.2 (equation 7) of Gabaix,
+Koijen, Richmond and Yogo: a principal component analysis of the investor ×
+firm holdings matrix of each quarter, with 128 dimensions. Built by
+<code class="docutils literal notranslate"><span class="pre">doit</span> <span class="pre">rs_embeddings</span></code> (<code class="docutils literal notranslate"><span class="pre">src/embeddings/make_rs_embeddings.py</span></code>) from the
+preprocessed holdings, one file per model, table and quarter:
+<code class="docutils literal notranslate"><span class="pre">_data/embeddings/{model}/{asset,investor,components}/YYYYQn.parquet</span></code>, with the
+run metadata in <code class="docutils literal notranslate"><span class="pre">metadata/YYYYQn.json</span></code>. See <code class="docutils literal notranslate"><span class="pre">design/04_models_and_benchmarks.md</span></code>.</p>
+<p>The four models differ in the matrix they decompose:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Model</p></th>
+<th class="head"><p>Entry of the matrix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">rs_binary</span></code></p></td>
+<td><p>1 if the investor holds the firm, else 0</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">rs_ranks</span></code></p></td>
+<td><p>Percentile rank of the holding within the investor, 0 if not held</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">rs_l_0</span></code></p></td>
+<td><p>Centered log holding, 0 if not held</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">rs_l_min</span></code></p></td>
+<td><p>Centered log holding, the investor’s smallest one if not held</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Each model has three tables:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Table</p></th>
+<th class="head"><p>One row per</p></th>
+<th class="head"><p>Columns</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">asset</span></code></p></td>
+<td><p>firm</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">quarter</span></code>, <code class="docutils literal notranslate"><span class="pre">permco</span></code>, <code class="docutils literal notranslate"><span class="pre">emb_0</span></code> … <code class="docutils literal notranslate"><span class="pre">emb_127</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">investor</span></code></p></td>
+<td><p>investor</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">quarter</span></code>, <code class="docutils literal notranslate"><span class="pre">investor_id</span></code>, <code class="docutils literal notranslate"><span class="pre">emb_0</span></code> … <code class="docutils literal notranslate"><span class="pre">emb_127</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">components</span></code></p></td>
+<td><p>dimension</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">quarter</span></code>, <code class="docutils literal notranslate"><span class="pre">k</span></code>, <code class="docutils literal notranslate"><span class="pre">singular_value</span></code>, <code class="docutils literal notranslate"><span class="pre">explained_variance_ratio</span></code>, <code class="docutils literal notranslate"><span class="pre">cumulative_explained_variance</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">components</span></code> tables are what Figure 3 averages. The embeddings are derived
+from S12 data licensed through WRDS: research by subscribers only, do not
+redistribute.</p>
+<section id="rs-l-k-4-6-and-10">
+<h2>RS-L (K = 4, 6 and 10)<a class="headerlink" href="#rs-l-k-4-6-and-10" title="Link to this heading">#</a></h2>
+<p>RS-L is not a PCA: it fits a low-rank model of the centered log holdings by
+alternating least squares, using held positions only. It is not nested in K,
+so each K is its own model, <code class="docutils literal notranslate"><span class="pre">rs_l_k4</span></code>, <code class="docutils literal notranslate"><span class="pre">rs_l_k6</span></code> and <code class="docutils literal notranslate"><span class="pre">rs_l_k10</span></code>, with an
+<code class="docutils literal notranslate"><span class="pre">asset</span></code> and an <code class="docutils literal notranslate"><span class="pre">investor</span></code> table (<code class="docutils literal notranslate"><span class="pre">emb_0</span></code> … <code class="docutils literal notranslate"><span class="pre">emb_{K-1}</span></code>) and no <code class="docutils literal notranslate"><span class="pre">components</span></code>.
+Built by <code class="docutils literal notranslate"><span class="pre">doit</span> <span class="pre">rs_l_embeddings</span></code> (<code class="docutils literal notranslate"><span class="pre">src/embeddings/make_rs_l_embeddings.py</span></code>);
+see “RS-L embeddings” in <code class="docutils literal notranslate"><span class="pre">design/04_models_and_benchmarks.md</span></code>.</p>
+</section>
+<section id="dataframe-glimpse">
+<h2>DataFrame Glimpse<a class="headerlink" href="#dataframe-glimpse" title="Link to this heading">#</a></h2>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Rows: 167417
+Columns: 130
+$ quarter &lt;datetime[ns]&gt; 2002-03-31 00:00:00, 2002-03-31 00:00:00, 2002-03-31 00:00:00, 2002-03-31 00:00:00, 2002-03-31 00:00:00
+$ permco           &lt;i64&gt; 7, 25, 29, 33, 61
+$ emb_0            &lt;f64&gt; 1.5878173615603155, 1.62668888790093, 3.169093247113193, 0.5793898973017043, 2.5105369876364287
+$ emb_1            &lt;f64&gt; -0.677742243608979, -0.685772577591538, 0.745520773065449, -0.556783882357759, -0.4809257248775663
+$ emb_2            &lt;f64&gt; -1.1535692259809043, -0.994408456393343, 1.1797111689258406, -0.4295384440473243, -0.7283960122360746
+$ emb_3            &lt;f64&gt; -0.7787089250303085, -1.3224914547972069, 0.9459429460103054, -0.19305430775818272, -1.7970920404001707
+$ emb_4            &lt;f64&gt; -1.266342908743923, 0.3200537713268386, 0.623368985127977, 0.366835231237223, -0.3383525343532327
+$ emb_5            &lt;f64&gt; 2.2251806550594377, 0.2865399424234013, -1.65965951575388, 0.18645914354481372, 1.3964999121698258
+$ emb_6            &lt;f64&gt; -1.7710591863329723, 0.12882712306690824, 2.010758885994533, 0.40015908863724076, -1.5002471452795074
+$ emb_7            &lt;f64&gt; 0.925602310685324, 1.0229510603646663, -0.41734311147208064, 0.9737281650085164, -0.1915100383157822
+$ emb_8            &lt;f64&gt; 0.007766259730969615, 0.12070939366644651, 0.303169585055598, 0.15699097869778547, 0.674462189803426
+$ emb_9            &lt;f64&gt; -1.1577179230437868, -1.1963924760672937, 0.10664463248585737, -1.7593679399355535, -0.18071739168931814
+$ emb_10           &lt;f64&gt; 0.059665256766164354, 0.5620396821620365, 1.0505751875059268, 0.736378857125664, -0.7292968143142484
+$ emb_11           &lt;f64&gt; -0.19451137311021144, -1.5364941293748209, 0.6162717623520273, -0.571273975939594, 0.5637603610180605
+$ emb_12           &lt;f64&gt; 0.502087802503519, -0.224733919186218, 0.4100361360202507, 0.18045234829480222, -0.8899579007613815
+$ emb_13           &lt;f64&gt; -0.646484670970659, -0.539429597268681, -0.4483380841095645, -0.23620200491074556, 0.904008683084124
+$ emb_14           &lt;f64&gt; -0.12176088158581654, -0.7888410043400623, -1.29106729857839, 0.33213815164268734, 1.8133468971773206
+$ emb_15           &lt;f64&gt; 0.022150524616026842, 1.0820062781607236, -4.30833529608123, -0.0777631591342947, 1.4442536257238792
+$ emb_16           &lt;f64&gt; 0.809985219214403, 1.2776767115190826, -1.1882881711976672, -0.4762332775441947, 0.5498923667241213
+$ emb_17           &lt;f64&gt; -1.5144236182298332, -0.594137216702178, -0.601003573218252, -0.507417496841781, 1.3852613493292947
+$ emb_18           &lt;f64&gt; 1.0665554635286172, 1.078106191831513, -2.2391234810667187, -0.36637691547533185, 2.89641877094632
+$ emb_19           &lt;f64&gt; -0.2864398146204545, -0.2958847425376395, -2.84147660815412, -0.00356976600034512, 2.00757128371518
+$ emb_20           &lt;f64&gt; -0.920290905531962, 1.1973624831293637, -5.5894384205054, -0.629554419243513, -0.7705469513827216
+$ emb_21           &lt;f64&gt; -0.7113119959946195, -1.4402799683267693, 1.42972622114609, 0.2617020192887598, -1.3022766862434412
+$ emb_22           &lt;f64&gt; 0.209541866838508, 0.7146261483526176, -2.9186550046092044, 0.7903203080226775, -0.37715509575313555
+$ emb_23           &lt;f64&gt; -1.8674745907337358, 0.488775837779521, -3.4668771082216345, -0.91031045229837, -2.508198734835343
+$ emb_24           &lt;f64&gt; 0.491945591564594, 1.2077416451904446, 1.290404617209752, -0.492615820877356, -0.37116582407556
+$ emb_25           &lt;f64&gt; -0.9354976740736604, 0.442104702094926, -2.754592823539929, -0.31371142582981, 0.118078015162955
+$ emb_26           &lt;f64&gt; 1.6694716623678476, 0.064150395262741, 2.106274455719507, 0.1632925552777314, -0.34296115029498847
+$ emb_27           &lt;f64&gt; -0.2539327069505212, -0.03679181798382237, -1.0833918659550574, -0.15989281292707713, -0.0659304787590297
+$ emb_28           &lt;f64&gt; -0.205837572595383, 0.413977716652511, -3.821338630685393, 0.2981114637719302, -0.523477392390334
+$ emb_29           &lt;f64&gt; -0.3182209888927313, -0.8930346404926643, -1.629589742362446, -1.1383365222054984, -0.46320017935656577
+$ emb_30           &lt;f64&gt; -1.37672082220358, 1.3787153021444214, 4.425082395882014, 0.3358012053649092, -0.857864939928243
+$ emb_31           &lt;f64&gt; 0.25225571537849717, -0.43051623174141157, -0.6643093769000545, 0.4506671728442187, 0.2692392333189623
+$ emb_32           &lt;f64&gt; -0.7869564982443533, 0.24299320560003365, 3.2902214493260438, -0.822108337078542, -0.968758177343242
+$ emb_33           &lt;f64&gt; 0.3903582694642857, -0.7333831131752303, -0.520098851037328, -1.2549860355729123, 0.1931710357638561
+$ emb_34           &lt;f64&gt; 1.7072185356426386, 0.290466653110897, 2.8376708611948342, -0.3031165467548123, 2.30308734586411
+$ emb_35           &lt;f64&gt; 0.022340255382822215, 1.330082580986856, -3.13024876598044, -0.4003074684162317, -0.13897992827262276
+$ emb_36           &lt;f64&gt; 0.1204606762988781, -0.0937594919330828, 6.24528081230806, 0.3105273222570186, -2.0152897566318857
+$ emb_37           &lt;f64&gt; 2.445896988879662, -1.7410013954403085, 0.17471556493155316, 0.3006220339876506, 1.69250869863551
+$ emb_38           &lt;f64&gt; -3.225671992532653, -0.5082478659620806, 4.642668283715403, 0.4248175009804857, -1.2409959122938934
+$ emb_39           &lt;f64&gt; 0.0926415091018458, 0.48691653586511535, 5.5521900769334, 0.577108849821567, 0.003598998064967314
+$ emb_40           &lt;f64&gt; -0.010184758957464395, 0.041527068120757724, 0.890533799172006, -0.389529397199003, 0.798027537236697
+$ emb_41           &lt;f64&gt; -0.1613636392599373, 1.3531835701645931, 6.69986703203151, 0.500076483379394, -0.6172697552734987
+$ emb_42           &lt;f64&gt; 2.21652750545497, 0.5133416848552956, -1.6940668927879232, -0.6484697038972566, 1.0787186278096317
+$ emb_43           &lt;f64&gt; -0.5268560830762017, -0.4469367986369165, 0.39251993110097355, -1.3899955723643629, -0.582866742733662
+$ emb_44           &lt;f64&gt; -0.4236530780352307, 0.8279196149725125, -0.211620770900248, 0.10886118801843264, 0.7402877528567967
+$ emb_45           &lt;f64&gt; -0.17795106053333917, 0.09889453870814, 3.070642402638126, -0.0956653719861319, -1.1433297404066767
+$ emb_46           &lt;f64&gt; -0.238961379291067, -0.9113355991880563, 1.1669890266837322, 0.33764724954370173, -1.0462010036148914
+$ emb_47           &lt;f64&gt; -0.473950816776693, 1.0794907178345, -1.041639710764543, 0.20013522791752122, 0.826366776731694
+$ emb_48           &lt;f64&gt; -1.1427759158270216, 0.26136172573157174, -3.3314558842966058, -1.1101885078448146, -3.6809584113453035
+$ emb_49           &lt;f64&gt; 1.8406831955336418, -0.3732765395065182, -0.3580200165549438, -0.05375119798040576, 0.6840364845882146
+$ emb_50           &lt;f64&gt; 0.4755620071543016, 0.19636459799891864, -1.3940849628323968, -1.169782982592259, 1.05938676183431
+$ emb_51           &lt;f64&gt; 0.29157865354854456, 0.4015855540439302, -0.60841722667594, 0.10004443838672696, -1.3008603762421769
+$ emb_52           &lt;f64&gt; 0.21873601885686253, -0.6448325588045726, -0.11938696010871934, 0.13514148127697886, -0.8299191586754117
+$ emb_53           &lt;f64&gt; -2.913998175833285, 0.1398007779128776, 0.135978310754315, -1.0789770641576988, -2.247953788923664
+$ emb_54           &lt;f64&gt; 0.698965188308575, -1.254747399253141, 0.932720745345221, -0.588578092497577, 0.03681387936425827
+$ emb_55           &lt;f64&gt; -2.5428228946170686, -0.452103081081218, 0.6485369815119175, -0.0325405111163618, -1.3515883686388337
+$ emb_56           &lt;f64&gt; 0.6016152771589394, 0.881370061288396, 5.09102978265139, -0.7659729326169554, 0.95346595474143
+$ emb_57           &lt;f64&gt; -0.7728798344437954, 0.34092692223490645, 5.816065725124636, -0.583319932043789, -0.21867368283293367
+$ emb_58           &lt;f64&gt; -1.4291957649014229, -0.8618424120027525, -2.59879469938932, -0.36963202715151944, 0.9639666001648
+$ emb_59           &lt;f64&gt; 1.1263192838131864, 0.2710367630593372, -2.2899692449221933, -0.26387096112862, -1.1615801645373878
+$ emb_60           &lt;f64&gt; -0.986719945878303, 1.0483945322777009, -2.149084913196945, 1.1124697907210779, -2.4421033674528276
+$ emb_61           &lt;f64&gt; 0.990992084575921, 0.4476091081423988, -3.6848837676222272, -0.0778387522412682, -0.606908182750611
+$ emb_62           &lt;f64&gt; -0.853918234214149, -0.0970797957706592, -1.4741700565567364, -0.449675180289875, -0.2579908232466362
+$ emb_63           &lt;f64&gt; -1.9014050683984993, 0.3690835680649293, 4.319151967553133, 0.32262363056160953, -2.52398653025088
+$ emb_64           &lt;f64&gt; 0.948816017418629, -0.22881345356196386, 4.15011277878253, 0.3302704726722834, 0.7225704018161143
+$ emb_65           &lt;f64&gt; -1.8947388137504766, -0.7401500723686936, -5.9565373864448565, -0.527270421087437, -1.6055064271444413
+$ emb_66           &lt;f64&gt; 0.657971377382026, 0.9306950954335335, -1.8141438288541132, -0.588349682034776, 0.881847671191302
+$ emb_67           &lt;f64&gt; -0.8546501686527767, 0.2911916693734203, -3.109904864373769, -0.4964076512081063, 0.2143374276647801
+$ emb_68           &lt;f64&gt; 0.5719521093381316, -0.744634968566569, -3.974661009343977, -0.421038649893989, 1.4395637771461067
+$ emb_69           &lt;f64&gt; 0.662540112891461, 0.2638529605955093, 9.67010532610036, 0.38124440824676736, -1.059905419952804
+$ emb_70           &lt;f64&gt; -0.1889051307996417, -0.848379671760763, 6.8798281192468345, 0.016444343870285677, -0.6904774090572404
+$ emb_71           &lt;f64&gt; -0.17132512924119517, -0.603468582242448, 1.821279305702156, -0.6965785130089914, -1.31425891701782
+$ emb_72           &lt;f64&gt; 0.5304327919419013, -0.722971464148578, 6.757976545653443, 0.0938204839343577, 0.02617471820904702
+$ emb_73           &lt;f64&gt; 0.2582515374927613, -0.209249935836114, 3.14429666999346, -0.6551331521337423, -0.6851346256803744
+$ emb_74           &lt;f64&gt; -0.4018428913323218, 0.19886450651556575, 1.165074300223002, 1.08373434521544, -0.6029597371980595
+$ emb_75           &lt;f64&gt; -0.2027947475551491, 1.529122065685882, 4.637059259569117, -0.0250199871189731, 1.1248208218809737
+$ emb_76           &lt;f64&gt; 1.2263197707262374, -0.0667444092168128, -1.1925723121220084, -0.47635935423727377, -1.2020562290870762
+$ emb_77           &lt;f64&gt; -2.1841449000912, 0.0919337106081556, -2.378077631697112, -0.757592076029384, 3.128202126619398
+$ emb_78           &lt;f64&gt; 0.3228038795530334, 0.36824418825331084, 3.374267586777643, -0.5037791332816447, 0.43964329383392564
+$ emb_79           &lt;f64&gt; -0.751735595587874, 0.2142283828801647, 1.6281631507966419, -0.598417206834704, 1.2401370575493758
+$ emb_80           &lt;f64&gt; -0.03140153088458808, 0.3755139274155404, -4.380047164857834, -0.278634072538609, -0.524045302903004
+$ emb_81           &lt;f64&gt; -0.585549757403735, 1.4736616123453234, -0.755756812049844, -0.14794687665772527, -0.842600683452608
+$ emb_82           &lt;f64&gt; -0.7223168450619585, 0.415231588448102, 6.710199872370534, 0.0531511154239468, 0.44889546200339236
+$ emb_83           &lt;f64&gt; 0.618556594804454, 0.0965102409619956, -2.3277769268515445, -0.558503727644746, -0.2842729376695576
+$ emb_84           &lt;f64&gt; -0.665094332375897, -0.22561530699256885, 0.10325575661636646, 0.30897410934507424, -0.66423404382633
+$ emb_85           &lt;f64&gt; -0.00566838052711674, -0.5783951894216497, 1.5398965325571627, 0.5447858654296583, 1.4379693382978131
+$ emb_86           &lt;f64&gt; -0.0888293117241182, 0.772209759067172, -3.699522587623587, 0.24508507941570118, -0.919681326727634
+$ emb_87           &lt;f64&gt; -0.889627819011274, -0.040520184058688576, 0.9339913878821076, -0.836561750449912, 0.6764262428049516
+$ emb_88           &lt;f64&gt; 2.11558041225931, 0.8020351830711255, -0.33280746770613967, 0.34937360337252465, 1.6247678997026065
+$ emb_89           &lt;f64&gt; 0.259876848559667, 0.10906845113770762, -5.876532849100845, 0.563498087772788, -0.41323008837467445
+$ emb_90           &lt;f64&gt; -1.4974103759769146, 0.40438867323601, -1.7033045444653812, -0.5889086373290486, -0.562702074480834
+$ emb_91           &lt;f64&gt; -0.11415817825192533, 0.17032967963887027, 0.2825220154228493, 0.765123307267186, 1.21149837854568
+$ emb_92           &lt;f64&gt; 1.12701328848541, -1.3624328350175934, 1.549482509351039, -0.94358690922036, 1.0378916852813487
+$ emb_93           &lt;f64&gt; 0.834105886055998, -0.01490536870901052, -2.3902419290054615, 0.03245248000837908, 2.379442288799476
+$ emb_94           &lt;f64&gt; -0.1521401479901121, -0.10983785712041631, 5.650782175602653, -0.4764518249850465, -0.0403339843894779
+$ emb_95           &lt;f64&gt; -0.7396414130732364, 0.9378187134025373, 3.036115267666794, -0.508960223917482, -0.6161227115125405
+$ emb_96           &lt;f64&gt; 0.8445928539676486, 1.4066597830709442, 4.40985615330363, 0.833718991508682, 0.8311229303880223
+$ emb_97           &lt;f64&gt; 0.16570928334739965, -0.976537084437804, -1.1995763144891414, -0.708917783544767, -0.20407440546878186
+$ emb_98           &lt;f64&gt; 0.33870844129420186, -0.0299417829477337, -1.5313719299551276, 0.531397743996275, 0.26218576281438943
+$ emb_99           &lt;f64&gt; -1.2908136552143872, -0.3354776406473583, 2.227773649464642, 0.780490161739051, 0.603318249818917
+$ emb_100          &lt;f64&gt; 1.080973848812627, -1.480528137619431, -4.171273528203753, -1.158775758879532, 1.55342544443501
+$ emb_101          &lt;f64&gt; 0.015736238790982522, 1.729834069846888, 5.147740271620276, 1.0568282175434494, -0.3152780861991038
+$ emb_102          &lt;f64&gt; -0.05424286436150857, 0.843336883078872, 0.928442134304689, 0.172614814568827, -0.3558141054211416
+$ emb_103          &lt;f64&gt; 0.3871920743139023, 0.3150731892007297, 3.7042467928388927, 1.5729814214072115, -0.398179582428901
+$ emb_104          &lt;f64&gt; -1.9110725630717025, 0.3891753353650142, -2.9765376743652636, 0.15578655321513288, 1.70590923080731
+$ emb_105          &lt;f64&gt; -0.45367138827069264, -0.572310158973161, -2.533438518026026, 0.524599808076866, -1.25035872039252
+$ emb_106          &lt;f64&gt; 0.364181707533378, -0.446641779712855, 1.9624023958791783, 0.5890872482751015, -1.7730713214359766
+$ emb_107          &lt;f64&gt; -1.6661116580025568, 1.7668628901092556, 2.6061129029300814, -0.6825901639485004, 0.773807799320519
+$ emb_108          &lt;f64&gt; 0.297688387466052, 0.6084084705874677, -2.3143769876168645, 1.0233490805232188, 2.599887346435672
+$ emb_109          &lt;f64&gt; 0.24828378203477477, -1.0435544568877855, 0.2215527308891661, -0.501922414960565, -0.695392182768456
+$ emb_110          &lt;f64&gt; -1.0559867203560225, -0.761561089316827, -1.6519013949438222, -0.46330456407996573, 3.2685707012201313
+$ emb_111          &lt;f64&gt; 1.0514866342846407, -0.21653298302135812, 4.755894084263437, 0.8540302876142273, 0.813784953965372
+$ emb_112          &lt;f64&gt; 1.1174170676408488, 0.2965333327964287, -3.904920758221654, 0.792142909331598, 1.8904155063649168
+$ emb_113          &lt;f64&gt; -0.677365097864305, -0.23401496194213958, 2.06582971959522, 1.3635450709283206, 1.3384080092598745
+$ emb_114          &lt;f64&gt; 1.0021808698113137, -0.255697892438368, -0.0218578150508279, -0.13538950355131163, 3.2924613239772134
+$ emb_115          &lt;f64&gt; 0.38089408211198644, -0.066618424404266, 3.3812842361182183, -1.0541787655257513, 0.890151758322624
+$ emb_116          &lt;f64&gt; 1.2060765553166752, 1.038677055585896, 2.76327211765873, -1.2414101696778652, 0.16841698956934908
+$ emb_117          &lt;f64&gt; 1.1724799879308037, -0.7614367549838443, -2.6738388416522176, 1.0043955863298426, 0.502970916900435
+$ emb_118          &lt;f64&gt; -1.4002102668045169, 0.2312496637085529, 1.76304183995373, -1.0202970650640613, 1.50639203281652
+$ emb_119          &lt;f64&gt; 1.4737346013082855, 0.696523346961812, 0.762120076053765, -0.8500981335815363, 0.9018868984866063
+$ emb_120          &lt;f64&gt; -0.48654937014936217, -0.748110632814141, 1.7848541818977848, -0.49935125078896, 0.901722928350684
+$ emb_121          &lt;f64&gt; 0.680416683831005, 0.895539408319585, 3.1318441532469787, -1.700363490673527, -1.13961340596131
+$ emb_122          &lt;f64&gt; -0.3187270309586258, 0.4725863915108936, -1.77439652364544, -0.58179100798871, -0.8314712140083377
+$ emb_123          &lt;f64&gt; -0.11621207568797641, -1.8877000612956458, -1.7044736295044753, 0.023692061775777318, 1.1629579985219
+$ emb_124          &lt;f64&gt; -0.62350744933222, 0.07650906872255966, 2.6173497772582857, -0.991357425295191, 0.046102642712629066
+$ emb_125          &lt;f64&gt; 0.9213161458675945, 0.796541955041938, 6.15419486328081, 0.001487533190545571, 1.6686005006487166
+$ emb_126          &lt;f64&gt; 1.1289972970444409, -0.3507423502741923, -0.5884765443007796, 1.6029905968421383, 0.19261746084181272
+$ emb_127          &lt;f64&gt; 1.621449415792805, 0.17282450356165757, 3.84851771511008, 0.21097290420762518, 1.3761075717703846
+</pre></div>
+</div>
+</section>
+<section id="parts">
+<h2>Parts<a class="headerlink" href="#parts" title="Link to this heading">#</a></h2>
+<p><strong>96 files</strong>, 199.3 MB in all, 167,417 rows.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>File</p></th>
+<th class="head"><p>Size</p></th>
+<th class="head"><p>Rows</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q1.parquet</span></code></p></td>
+<td><p>2.3 MB</p></td>
+<td><p>1,923</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q2.parquet</span></code></p></td>
+<td><p>2.2 MB</p></td>
+<td><p>1,865</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q3.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,805</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2002Q4.parquet</span></code></p></td>
+<td><p>2.2 MB</p></td>
+<td><p>1,875</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q1.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,747</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q2.parquet</span></code></p></td>
+<td><p>2.2 MB</p></td>
+<td><p>1,884</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q3.parquet</span></code></p></td>
+<td><p>2.2 MB</p></td>
+<td><p>1,889</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2003Q4.parquet</span></code></p></td>
+<td><p>2.2 MB</p></td>
+<td><p>1,867</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q1.parquet</span></code></p></td>
+<td><p>2.2 MB</p></td>
+<td><p>1,839</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q2.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,805</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q3.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,764</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2004Q4.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,764</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q1.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,718</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q2.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,711</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q3.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,751</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2005Q4.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,758</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q1.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,720</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q2.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,697</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q3.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,695</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2006Q4.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,672</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q1.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,649</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q2.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,642</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q3.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,657</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2007Q4.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,676</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q1.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,673</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q2.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,694</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q3.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,698</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2008Q4.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,778</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q1.parquet</span></code></p></td>
+<td><p>2.1 MB</p></td>
+<td><p>1,788</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q2.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,704</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q3.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,643</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2009Q4.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,673</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q1.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,654</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q2.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,695</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q3.parquet</span></code></p></td>
+<td><p>1.9 MB</p></td>
+<td><p>1,614</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2010Q4.parquet</span></code></p></td>
+<td><p>2.0 MB</p></td>
+<td><p>1,722</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q1.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,523</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q2.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,507</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q3.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,529</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2011Q4.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,532</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q1.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,508</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q2.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,524</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q3.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,524</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2012Q4.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,509</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q1.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,537</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q2.parquet</span></code></p></td>
+<td><p>1.8 MB</p></td>
+<td><p>1,546</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q3.parquet</span></code></p></td>
+<td><p>1.9 MB</p></td>
+<td><p>1,556</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2013Q4.parquet</span></code></p></td>
+<td><p>1.9 MB</p></td>
+<td><p>1,570</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">2014Q1.parquet</span></code></p></td>
+<td><p>1.9 MB</p></td>
+<td><p>1,549</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2014Q2.parquet</span></code></p></td>
+<td><p>1.9 MB</p></td>
+<td><p>1,569</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>And 46 more: <code class="docutils literal notranslate"><span class="pre">assets.files(&quot;embeddings_rs_ranks_asset&quot;)</span></code> gives every file.</p>
+</section>
+<section id="provenance">
+<h2>Provenance<a class="headerlink" href="#provenance" title="Link to this heading">#</a></h2>
+<p>What this is, where it is, what made it and from what, as <code class="docutils literal notranslate"><span class="pre">index.json</span></code> records it.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>What</p></td>
+<td><p>Dataframe <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_ranks_asset</span></code>, of pipeline <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Where</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">./_data/embeddings/rs_ranks/asset/*.parquet</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Content</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sha256:189ed1e0804a28a8a862aaf91f2d095bc5c31e641022a6676852caa60840fe08</span></code> · 209,003,422 bytes · 167,417 rows · 130 columns</p></td>
+</tr>
+<tr class="row-odd"><td><p>Built by</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">doit</span></code> in <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Series</p></td>
+<td><p>129 columns documented</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="dataframe-manifest">
+<h2>Dataframe Manifest<a class="headerlink" href="#dataframe-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dataframe Name</p></th>
+<th class="head"><p>RS-Ranks asset embeddings</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Dataframe ID</p></td>
+<td><p><a class="reference internal" href="#"><span class="std std-doc">embeddings_rs_ranks_asset</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sources</p></td>
+<td><p>Thomson Reuters S12 mutual fund holdings, CRSP</p></td>
+</tr>
+<tr class="row-even"><td><p>Providers</p></td>
+<td><p>WRDS</p></td>
+</tr>
+<tr class="row-odd"><td><p>Provider Links</p></td>
+<td><p><a class="reference external" href="https://wrds-www.wharton.upenn.edu/">https://wrds-www.wharton.upenn.edu/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Tags</p></td>
+<td><p>Embeddings, Recommender System, Layer 4</p></td>
+</tr>
+<tr class="row-odd"><td><p>Access Types</p></td>
+<td><p>WRDS subscription</p></td>
+</tr>
+<tr class="row-even"><td><p>How is data pulled?</p></td>
+<td><p>PCA of the common-sample holdings (doit rs_embeddings)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dataframe Path</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">./_data/embeddings/rs_ranks/asset/*.parquet</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Linked Charts:</strong></p>
+<ul class="simple">
+<li><p>None</p></li>
+</ul>
+</section>
+<section id="pipeline-manifest">
+<h2>Pipeline Manifest<a class="headerlink" href="#pipeline-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Pipeline Name</p></th>
+<th class="head"><p>P16. Asset and Investor Embeddings</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Pipeline ID</p></td>
+<td><p><a class="reference internal" href="../../../index.html"><span class="std std-doc">juan-de-haro/p16_gabaix_et_al_2026</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Maintainer</p></td>
+<td><p>Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li</p></td>
+</tr>
+<tr class="row-even"><td><p>Contributors</p></td>
+<td><p>Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li</p></td>
+</tr>
+<tr class="row-odd"><td><p>Repository</p></td>
+<td><p><a class="github reference external" href="https://github.com/juan-de-haro/p16_gabaix_et_al_2026">juan-de-haro/p16_gabaix_et_al_2026</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Pipeline Web Page</p></td>
+<td><p><a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_chartbook_outputs/docs/index.html">Pipeline Web Page</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>OS Compatibility</p></td>
+<td><p>Windows, Linux, macOS</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Build Commands:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">doit</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+<div class="section ablog__blog_comments">
+   
+</div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="embeddings_rs_binary_components.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_binary_components</span></code> - RS-Binary explained variance</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="embeddings_rs_ranks_investor.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">juan-de-haro/p16_gabaix_et_al_2026:embeddings_rs_ranks_investor</span></code> - RS-Ranks investor embeddings</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rs-l-k-4-6-and-10">RS-L (K = 4, 6 and 10)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#parts">Parts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -26,8 +26,9 @@ Every model is scored on the same firms and split in each quarter. The scores
 of each quarter are in `_data/benchmarks/relative_valuation/results/`.
 
 The text-based embeddings of Figure 7 (Cohere and OpenAI, reduced to 4 and 10
-dimensions) are scored in 2022Q4 only, with the RS variants on the same split,
-in `_data/benchmarks/relative_valuation/results/text_2022Q4.parquet`
+dimensions) are scored in the single cross section of each period, 2022Q4 and
+2025Q4, with the RS variants on the same split, in
+`_data/benchmarks/relative_valuation/results/text_<quarter>.parquet`
 (`--text`); they are not in this summary.
 
 Written by `src/benchmarks/relative_valuation/run_relative_valuation.py
@@ -83,10 +84,11 @@ What this is, where it is, what made it and from what, as `index.json` records i
 | Dataframe Name                 | Relative valuation benchmark results                                                          |
 |--------------------------------|--------------------------------------------------------------------------------------|
 | Dataframe ID                   | [relative_valuation_results](../juan-de-haro--p16_gabaix_et_al_2026/relative_valuation_results.md)                                       |
-| Sources                        | WRDS Thomson Reuters S12 mutual fund holdings, CRSP, JKP characteristics                                          |
-| Providers                      | WRDS, WRDS, jkpfactors.com                                        |
-| Provider Links                 | https://wrds-www.wharton.upenn.edu/, https://wrds-www.wharton.upenn.edu/, https://jkpfactors.com/                                   |
+| Sources                        | Thomson Reuters S12 mutual fund holdings, CRSP, JKP Global Factor Data                                          |
+| Providers                      | WRDS                                        |
+| Provider Links                 | https://wrds-www.wharton.upenn.edu/                                   |
 | Tags                           | Benchmark, Relative Valuation, Embeddings, Figure 5, Figure 6                                             |
+| Access Types                   | WRDS subscription                                      |
 | How is data pulled?            | Built from the preprocessed tables and the saved embeddings by src/benchmarks/relative_valuation/run_relative_valuation.py                                                   |
 | Dataframe Path                 | `_data/benchmarks/relative_valuation/summary/results.parquet`                                                        |
 
@@ -104,9 +106,8 @@ What this is, where it is, what made it and from what, as `index.json` records i
 | Maintainer                      | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li               |
 | Contributors                    | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li |
 | Repository                     | https://github.com/juan-de-haro/p16_gabaix_et_al_2026                  |
-| Pipeline Web Page               | <a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_gabaix_et_al_2026/docs/index.html">Pipeline Web Page</a> |
+| Pipeline Web Page               | <a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_chartbook_outputs/docs/index.html">Pipeline Web Page</a> |
 | OS Compatibility                | Windows, Linux, macOS |
-| Linked Dataframes               |  [juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results](../../dataframes/juan-de-haro--p16_gabaix_et_al_2026/managed_portfolio_results.md)<br>  [juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results](../../dataframes/juan-de-haro--p16_gabaix_et_al_2026/relative_valuation_results.md)<br>  [juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results](../../dataframes/juan-de-haro--p16_gabaix_et_al_2026/return_comovement_results.md)<br>  |
 
 
 **Build Commands:**

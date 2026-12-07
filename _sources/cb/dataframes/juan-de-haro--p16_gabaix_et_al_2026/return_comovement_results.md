@@ -83,10 +83,11 @@ What this is, where it is, what made it and from what, as `index.json` records i
 | Dataframe Name                 | Return comovement benchmark results                                                          |
 |--------------------------------|--------------------------------------------------------------------------------------|
 | Dataframe ID                   | [return_comovement_results](../juan-de-haro--p16_gabaix_et_al_2026/return_comovement_results.md)                                       |
-| Sources                        | WRDS Thomson Reuters S12 mutual fund holdings, CRSP, JKP characteristics                                          |
-| Providers                      | WRDS, WRDS, jkpfactors.com                                        |
-| Provider Links                 | https://wrds-www.wharton.upenn.edu/, https://wrds-www.wharton.upenn.edu/, https://jkpfactors.com/                                   |
+| Sources                        | Thomson Reuters S12 mutual fund holdings, CRSP, JKP Global Factor Data                                          |
+| Providers                      | WRDS                                        |
+| Provider Links                 | https://wrds-www.wharton.upenn.edu/                                   |
 | Tags                           | Benchmark, Return Comovement, Embeddings, Figure 9, Figure 10, Figure 11                                             |
+| Access Types                   | WRDS subscription                                      |
 | How is data pulled?            | Built from firm_monthly, the preprocessed tables and the saved embeddings by src/benchmarks/return_comovement.py                                                   |
 | Dataframe Path                 | `_data/benchmarks/return_comovement/summary/results.parquet`                                                        |
 
@@ -104,9 +105,8 @@ What this is, where it is, what made it and from what, as `index.json` records i
 | Maintainer                      | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li               |
 | Contributors                    | Juan de Haro, Shuxin Zhang, Yanne Guo, Zonglin Li |
 | Repository                     | https://github.com/juan-de-haro/p16_gabaix_et_al_2026                  |
-| Pipeline Web Page               | <a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_gabaix_et_al_2026/docs/index.html">Pipeline Web Page</a> |
+| Pipeline Web Page               | <a href="file:///Users/juandeharo/repos/uchicago-data-pipelines-qf/p16_chartbook_outputs/docs/index.html">Pipeline Web Page</a> |
 | OS Compatibility                | Windows, Linux, macOS |
-| Linked Dataframes               |  [juan-de-haro/p16_gabaix_et_al_2026:managed_portfolio_results](../../dataframes/juan-de-haro--p16_gabaix_et_al_2026/managed_portfolio_results.md)<br>  [juan-de-haro/p16_gabaix_et_al_2026:relative_valuation_results](../../dataframes/juan-de-haro--p16_gabaix_et_al_2026/relative_valuation_results.md)<br>  [juan-de-haro/p16_gabaix_et_al_2026:return_comovement_results](../../dataframes/juan-de-haro--p16_gabaix_et_al_2026/return_comovement_results.md)<br>  |
 
 
 **Build Commands:**
